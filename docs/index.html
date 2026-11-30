@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nibras Docs — Privacy</title>
+  <meta name="description" content="An offline-first document editor, with optional cloud sync and subscriptions.">
+  <meta name="theme-color" content="#1d4a3c" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10120e" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://m.nibrascode.com/docs/">
+  <link rel="alternate" hreflang="en" href="https://m.nibrascode.com/docs/">
+  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/docs/">
+  <link rel="alternate" hreflang="ar" href="https://m.nibrascode.com/ar/docs/">
+  <link rel="alternate" hreflang="tr" href="https://m.nibrascode.com/tr/docs/">
+  <link rel="alternate" hreflang="x-default" href="https://m.nibrascode.com/docs/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preload" href="../fonts/InstrumentSans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/site.css">
+  <script>(function(){var k="nibras-theme",t=null;try{t=localStorage.getItem(k)}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../">
+      <span class="brand-mark">m</span>
+      <span class="brand-text">
+        <span class="brand-name">NibrasCode</span>
+        <span class="brand-sub">Privacy</span>
+      </span>
+    </a>
+    <div class="header-tools">
+      <nav class="lang-switch" aria-label="Language"><a href="../docs/" hreflang="en" lang="en" aria-current="true">English</a><a href="../az/docs/" hreflang="az" lang="az" aria-current="false">Azərbaycan</a><a href="../ar/docs/" hreflang="ar" lang="ar" aria-current="false">العربية</a><a href="../tr/docs/" hreflang="tr" lang="tr" aria-current="false">Türkçe</a></nav>
+      <button type="button" class="theme-btn" id="theme-toggle" data-label-light="Light mode" data-label-dark="Dark mode" aria-label="Dark mode">
+        <span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg></span>
+        <span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 13.2A6.8 6.8 0 1 1 10.8 6.5 5.3 5.3 0 0 0 17.5 13.2z"/></svg></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="app-hero">
+    <div class="wrap-narrow">
+      <a class="back" href="../">← All apps</a>
+      <div class="app-head">
+        <img class="app-icon" src="../icons/docs.png" alt="" width="88" height="88">
+        <div>
+          <h1 class="display">Nibras Docs</h1>
+          <p class="tagline">An offline-first document editor, with optional cloud sync and subscriptions.</p>
+          <p class="pkg-line">Package: com.nibras.docs</p>
+          <div class="links"><a class="pill" href="https://github.com/nibrascode/docs" rel="noopener noreferrer">Source on GitHub</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="policy">
+    <div class="wrap-narrow">
+      <article class="policy-card">
+        <p class="updated">Last updated: 1 December 2026</p>
+        <h2>Summary</h2>
+<p>Nibras Docs is an offline-first document editor for Android. You can write and keep documents on your device without an account. Optional Google sign-in, cloud sync (Supabase) and paid plans (RevenueCat: Pro and Ultra) are available. This page is based on the app’s source code and configuration. There is no advertising SDK in the project.</p><h2>On the device and permissions</h2>
+<p>Documents, drafts and settings can stay in the app’s local storage. Camera is used only if you insert a photo; the permission is optional. Images and exports go through the system photo picker, the share sheet or the Storage Access Framework, so the release build removes broad media and storage permissions. Internet is used for optional sign-in, cloud sync and subscription checks — not to upload your documents unless you turn sync on.</p><h2>Optional account, sync and subscriptions</h2>
+<p>If you sign in with Google, the app uses the system account picker and sends an ID token to Supabase Auth (scopes: email, profile, openid). Google may provide your email, name and profile image to create the session. You can also use email sign-in or stay offline, depending on what is enabled in the build. If you turn on cloud sync, document data is stored in the Nibras Docs Supabase project so it can be synchronised across your devices; access is tied to your signed-in user. Subscriptions (Pro and Ultra) are handled by the store and RevenueCat, which receives an app-user identifier after you sign in so entitlements can be attached to the account. We do not receive your full card number. Free use may include limits described in the app (for example a daily cap on new documents or pages). You can sign out, turn sync off, or uninstall to remove local data. For deletion of a cloud account or synced documents, write to nibrascode@gmail.com from the email on the account.</p><h2>Children</h2>
+<p>The app does not collect personal information from anyone, including children. It is not directed at children under 13.</p><h2>Changes</h2>
+<p>If this policy changes, we will update the date on this page and publish the new text here.</p><h2>Contact</h2>
+<p>Questions about this policy: nibrascode@gmail.com. Developer: NibrasCode (Mahir Aliyev).</p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div><strong>Developer:</strong> NibrasCode (Mahir Aliyev)</div>
+      <div><strong>Contact:</strong> <a href="mailto:nibrascode@gmail.com">nibrascode@gmail.com</a></div>
+    </div>
+    <div>m.nibrascode.com</div>
+  </div>
+  <div class="wrap"><p class="fine">This website stores only your language and theme choice on your device. It does not set tracking cookies and does not load third-party scripts.</p></div>
+</footer>
+<script src="../js/site.js" defer></script>
+</body>
+</html>
