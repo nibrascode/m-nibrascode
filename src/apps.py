@@ -675,3 +675,36 @@ APPS.append({
         sec_children(), sec_changes(), sec_contact(),
     ],
 })
+
+APPS.append({
+    "slug": "formulas",
+    "package": "com.nibrascode.mathphysics",
+    "verified": "source",
+    "updated": S("1 December 2026", "1 dekabr 2026", "١ ديسمبر ٢٠٢٦", "1 Aralık 2026"),
+    "name": S("Nibras Formulas & Calculator", "Nibras Düsturlar Kalkulyator", "Nibras صيغ الرياضيات والفيزياء", "Nibras Formül Hesap Makinesi"),
+    "tagline": S(
+        "A calculator, math solver and physics formulas that work on your device, offline.",
+        "Cihazınızda, internetsiz işləyən kalkulyator, riyaziyyat həlli və fizika düsturları.",
+        "آلة حاسبة وحلّال رياضيات وصيغ فيزيائية تعمل على جهازك دون إنترنت.",
+        "Cihazınızda, internetsiz çalışan hesap makinesi, matematik çözücü ve fizik formülleri.",
+    ),
+    "github": "https://github.com/nibrascode/nibras-mathphysics",
+    "sections": [
+        sec(("Summary", "Qısa məlumat", "خلاصة", "Özet"),
+            ["Nibras Formulas & Calculator is a calculator, math solver and physics formula app made by NibrasCode. Calculations, graphs, 3D views, simulations and unit conversion run on your device and work without an internet connection. There is no account and no advertising or analytics SDK in the source, and nothing is sold in this version. We, the developer, do not receive your calculations, history or images."],
+            ["Nibras Düsturlar Kalkulyator NibrasCode-un hazırladığı kalkulyator, riyaziyyat həlli və fizika düsturları tətbiqidir. Hesablamalar, qrafiklər, 3D görüntülər, simulyasiyalar və vahid çevirmə cihazınızda aparılır və internetsiz işləyir. Mənbədə hesab, reklam və analitika SDK-sı yoxdur, bu versiyada heç nə satılmır. Tərtibatçı olaraq hesablamalarınızı, tarixçənizi və şəkillərinizi almırıq."],
+            ["تطبيق Nibras صيغ الرياضيات والفيزياء آلة حاسبة وحلّال رياضيات ومكتبة صيغ فيزيائية من إعداد نبراس كود. تتم الحسابات والرسوم البيانية والعروض ثلاثية الأبعاد والمحاكاة وتحويل الوحدات على جهازك وتعمل دون اتصال بالإنترنت. لا يوجد في المصدر حساب ولا أدوات إعلان أو تحليل، ولا يُباع شيء في هذا الإصدار. نحن المطوّرين لا نتلقى حساباتك ولا سجلك ولا صورك."],
+            ["Nibras Formül Hesap Makinesi, NibrasCode tarafından geliştirilen bir hesap makinesi, matematik çözücü ve fizik formülleri uygulamasıdır. Hesaplamalar, grafikler, 3D görünümler, simülasyonlar ve birim dönüştürme cihazınızda yapılır ve internet bağlantısı olmadan çalışır. Kaynakta hesap, reklam veya analitik SDK’sı yoktur ve bu sürümde hiçbir şey satılmaz. Geliştirici olarak hesaplamalarınızı, geçmişinizi veya görüntülerinizi almayız."]),
+        sec(("Permissions and ML Kit", "İcazələr və ML Kit", "الأذونات وML Kit", "İzinler ve ML Kit"),
+            ["The app does not request the camera or storage permission. The text scanner opens the system camera app or the system photo picker, and only the image you choose is read. Text is recognised on the device by Google ML Kit Text Recognition, whose model is bundled in the app; the app does not upload your image or the recognised text. The ML Kit library adds the INTERNET and ACCESS_NETWORK_STATE permissions to the package. According to Google, ML Kit may send diagnostic and usage information to Google, such as the device model and Android version, the app package name and version, performance metrics, error codes and a per-installation identifier that is not meant to identify you. This is handled under Google’s privacy policy."],
+            ["Tətbiq kamera və ya yaddaş icazəsi istəmir. Mətn skaneri sistemin kamera tətbiqini və ya sistem foto seçicisini açır və yalnız seçdiyiniz şəkil oxunur. Mətn cihazda, modeli tətbiqə daxil edilmiş Google ML Kit Text Recognition ilə tanınır; tətbiq şəklinizi və tanınan mətni yükləmir. ML Kit kitabxanası paketə INTERNET və ACCESS_NETWORK_STATE icazələrini əlavə edir. Google-un məlumatına görə, ML Kit Google-a diaqnostika və istifadə məlumatı göndərə bilər: cihaz modeli və Android versiyası, tətbiqin paket adı və versiyası, performans göstəriciləri, xəta kodları və sizi tanımaq üçün nəzərdə tutulmayan quraşdırma identifikatoru. Bu, Google-un məxfilik siyasətinə uyğun idarə olunur."],
+            ["لا يطلب التطبيق إذن الكاميرا ولا إذن التخزين. يفتح ماسح النصوص تطبيق الكاميرا في النظام أو منتقي الصور في النظام، ولا تُقرأ إلا الصورة التي تختارها. يتم التعرف على النص على الجهاز بواسطة Google ML Kit Text Recognition الذي نموذجه مضمّن في التطبيق؛ ولا يرفع التطبيق صورتك ولا النص المتعرَّف عليه. تضيف مكتبة ML Kit إذنَي INTERNET وACCESS_NETWORK_STATE إلى الحزمة. وبحسب جوجل قد ترسل ML Kit إلى جوجل معلومات تشخيصية ومعلومات استخدام، مثل طراز الجهاز وإصدار أندرويد واسم حزمة التطبيق وإصداره ومقاييس الأداء ورموز الأخطاء ومعرّفًا خاصًا بالتثبيت لا يُقصد به التعرف عليك. ويخضع ذلك لسياسة خصوصية جوجل."],
+            ["Uygulama kamera veya depolama izni istemez. Metin tarayıcı sistemin kamera uygulamasını veya sistem fotoğraf seçicisini açar ve yalnızca seçtiğiniz görüntü okunur. Metin, modeli uygulamaya dahil edilmiş Google ML Kit Text Recognition ile cihazda tanınır; uygulama görüntünüzü veya tanınan metni yüklemez. ML Kit kitaplığı pakete INTERNET ve ACCESS_NETWORK_STATE izinlerini ekler. Google’a göre ML Kit, Google’a tanılama ve kullanım bilgileri gönderebilir: cihaz modeli ve Android sürümü, uygulamanın paket adı ve sürümü, performans ölçümleri, hata kodları ve sizi tanımlamaya yönelik olmayan kuruluma özel bir tanımlayıcı. Bu, Google’ın gizlilik politikasına göre işlenir."]),
+        sec(("Data on the device", "Cihazdakı məlumatlar", "البيانات على الجهاز", "Cihazdaki veriler"),
+            ["Calculation history, your own constants and settings (theme, angle unit, precision, memory) are stored only on your device. Android backup is turned off for this app. A PDF you export is created on the device and leaves it only if you share it through the Android share sheet. Clearing the app’s data or uninstalling the app removes everything."],
+            ["Hesablama tarixçəsi, öz sabitləriniz və ayarlar (mövzu, bucaq vahidi, dəqiqlik, yaddaş) yalnız cihazınızda saxlanılır. Bu tətbiq üçün Android ehtiyat nüsxəsi söndürülüb. İxrac etdiyiniz PDF cihazda yaradılır və yalnız Android paylaşım vərəqi ilə paylaşsanız cihazdan çıxır. Tətbiqin məlumatlarını təmizləmək və ya tətbiqi silmək hamısını silir."],
+            ["يُحفظ سجل الحسابات وثوابتك الخاصة والإعدادات (السمة ووحدة الزاوية والدقة والذاكرة) على جهازك فقط. النسخ الاحتياطي في أندرويد معطّل لهذا التطبيق. يُنشأ ملف PDF الذي تصدّره على الجهاز ولا يغادره إلا إذا شاركته عبر ورقة المشاركة في أندرويد. مسح بيانات التطبيق أو إلغاء تثبيته يحذف كل شيء."],
+            ["Hesaplama geçmişi, kendi sabitleriniz ve ayarlar (tema, açı birimi, hassasiyet, bellek) yalnızca cihazınızda saklanır. Bu uygulama için Android yedeklemesi kapalıdır. Dışa aktardığınız PDF cihazda oluşturulur ve yalnızca Android paylaşım sayfasıyla paylaşırsanız cihazdan çıkar. Uygulama verilerini temizlemek veya uygulamayı kaldırmak her şeyi siler."]),
+        sec_children(), sec_changes(), sec_contact(),
+    ],
+})

@@ -63,6 +63,7 @@ NAMES = {
     "Nibras Docs": L(ru="Nibras Docs", fr="Nibras Docs", de="Nibras Docs", es="Nibras Docs", pt="Nibras Docs", id="Nibras Docs", ur="نبراس ڈاکس", fa="نبراس داکس", hi="Nibras Docs", zh="Nibras Docs", ja="Nibras Docs", ko="Nibras Docs"),
     "Nibras Media Converter": L(ru="Nibras Media Converter", fr="Nibras Media Converter", de="Nibras Media Converter", es="Nibras Media Converter", pt="Nibras Media Converter", id="Nibras Media Converter", ur="نبراس میڈیا کنورٹر", fa="نبراس تبدیل‌گر رسانه", hi="Nibras Media Converter", zh="Nibras Media Converter", ja="Nibras Media Converter", ko="Nibras Media Converter"),
     "Ziruv": L(ru="Ziruv", fr="Ziruv", de="Ziruv", es="Ziruv", pt="Ziruv", id="Ziruv", ur="زیروف", fa="زیروف", hi="Ziruv", zh="Ziruv", ja="Ziruv", ko="Ziruv"),
+    "Nibras Formulas & Calculator": L(ru="Nibras Формулы и Калькулятор", fr="Nibras Formules Calculatrice", de="Nibras Formeln & Rechner", es="Nibras Fórmulas y Calculadora", pt="Nibras Fórmulas e Calculadora", id="Nibras Rumus & Kalkulator", ur="Nibras فارمولے اور کیلکولیٹر", fa="Nibras فرمول‌ها و ماشین‌حساب", hi="Nibras Formulas & Calculator", zh="Nibras 公式与计算器", ja="Nibras 公式＆電卓", ko="Nibras 공식 & 계산기"),
 }
 
 TAGLINES = {
@@ -331,6 +332,20 @@ TAGLINES = {
         zh="一款 AI 助手。无需账户即可使用；您发送的消息用于生成回复。",
         ja="AIアシスタント。アカウントなしで使えます。送信したメッセージは返信を作るために使われます。",
         ko="AI 도우미. 계정 없이 사용할 수 있으며, 보낸 메시지는 답변을 만드는 데 사용됩니다.",
+    ),
+    "A calculator, math solver and physics formulas that work on your device, offline.": L(
+        ru="Калькулятор, решатель задач по математике и формулы физики — на вашем устройстве, без интернета.",
+        fr="Calculatrice, solveur mathématique et formules de physique sur votre appareil, hors ligne.",
+        de="Taschenrechner, Mathe-Löser und Physikformeln auf Ihrem Gerät, offline.",
+        es="Calculadora, solucionador matemático y fórmulas de física en su dispositivo, sin conexión.",
+        pt="Calculadora, solucionador de matemática e fórmulas de física no seu dispositivo, offline.",
+        id="Kalkulator, pemecah soal matematika, dan rumus fisika di perangkat Anda, secara luring.",
+        ur="کیلکولیٹر، ریاضی حل اور فزکس کے فارمولے، آپ کے آلے پر، بغیر انٹرنیٹ کے۔",
+        fa="ماشین‌حساب، حل‌کنندهٔ ریاضی و فرمول‌های فیزیک روی دستگاه شما، بدون اینترنت.",
+        hi="आपके डिवाइस पर, ऑफ़लाइन चलने वाला कैलकुलेटर, गणित सॉल्वर और भौतिकी सूत्र।",
+        zh="在设备上离线使用的计算器、数学求解器和物理公式。",
+        ja="端末でオフラインのまま使える電卓、数学ソルバー、物理公式。",
+        ko="기기에서 오프라인으로 작동하는 계산기, 수학 풀이 도구, 물리 공식.",
     ),
 }
 
