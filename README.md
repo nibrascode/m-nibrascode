@@ -9,7 +9,7 @@ Public privacy policies for NibrasCode (Mahir Aliyev) Android apps.
 
 ## Languages
 
-English, Azerbaijani, Arabic and Turkish. Each app has a clean URL, for example `/nova/` and `/az/nova/`.
+Sixteen languages: English, Arabic, Azerbaijani, Turkish, Russian, French, German, Spanish, Portuguese, Indonesian, Urdu, Persian, Hindi, Chinese, Japanese and Korean. Arabic, Urdu and Persian are right-to-left. English is at the root; other languages use a prefix, for example `/az/nova/`.
 
 ## Rebuild
 

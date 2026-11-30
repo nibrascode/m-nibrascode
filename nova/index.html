@@ -10,9 +10,21 @@
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://m.nibrascode.com/nova/">
   <link rel="alternate" hreflang="en" href="https://m.nibrascode.com/nova/">
-  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/nova/">
   <link rel="alternate" hreflang="ar" href="https://m.nibrascode.com/ar/nova/">
+  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/nova/">
   <link rel="alternate" hreflang="tr" href="https://m.nibrascode.com/tr/nova/">
+  <link rel="alternate" hreflang="ru" href="https://m.nibrascode.com/ru/nova/">
+  <link rel="alternate" hreflang="fr" href="https://m.nibrascode.com/fr/nova/">
+  <link rel="alternate" hreflang="de" href="https://m.nibrascode.com/de/nova/">
+  <link rel="alternate" hreflang="es" href="https://m.nibrascode.com/es/nova/">
+  <link rel="alternate" hreflang="pt" href="https://m.nibrascode.com/pt/nova/">
+  <link rel="alternate" hreflang="id" href="https://m.nibrascode.com/id/nova/">
+  <link rel="alternate" hreflang="ur" href="https://m.nibrascode.com/ur/nova/">
+  <link rel="alternate" hreflang="fa" href="https://m.nibrascode.com/fa/nova/">
+  <link rel="alternate" hreflang="hi" href="https://m.nibrascode.com/hi/nova/">
+  <link rel="alternate" hreflang="zh" href="https://m.nibrascode.com/zh/nova/">
+  <link rel="alternate" hreflang="ja" href="https://m.nibrascode.com/ja/nova/">
+  <link rel="alternate" hreflang="ko" href="https://m.nibrascode.com/ko/nova/">
   <link rel="alternate" hreflang="x-default" href="https://m.nibrascode.com/nova/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -31,7 +43,15 @@
       </span>
     </a>
     <div class="header-tools">
-      <nav class="lang-switch" aria-label="Language"><a href="../nova/" hreflang="en" lang="en" aria-current="true">English</a><a href="../az/nova/" hreflang="az" lang="az" aria-current="false">Azərbaycan</a><a href="../ar/nova/" hreflang="ar" lang="ar" aria-current="false">العربية</a><a href="../tr/nova/" hreflang="tr" lang="tr" aria-current="false">Türkçe</a></nav>
+      <details class="lang-drop">
+        <summary class="lang-summary" aria-label="Language">
+          <span class="lang-current" lang="en">English</span>
+          <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="lang-menu" role="listbox" aria-label="Language">
+          <a href="../nova/" hreflang="en" lang="en" role="option" aria-selected="true" aria-current="true">English</a><a href="../ar/nova/" hreflang="ar" lang="ar" role="option" aria-selected="false" aria-current="false">العربية</a><a href="../az/nova/" hreflang="az" lang="az" role="option" aria-selected="false" aria-current="false">Azərbaycan</a><a href="../tr/nova/" hreflang="tr" lang="tr" role="option" aria-selected="false" aria-current="false">Türkçe</a><a href="../ru/nova/" hreflang="ru" lang="ru" role="option" aria-selected="false" aria-current="false">Русский</a><a href="../fr/nova/" hreflang="fr" lang="fr" role="option" aria-selected="false" aria-current="false">Français</a><a href="../de/nova/" hreflang="de" lang="de" role="option" aria-selected="false" aria-current="false">Deutsch</a><a href="../es/nova/" hreflang="es" lang="es" role="option" aria-selected="false" aria-current="false">Español</a><a href="../pt/nova/" hreflang="pt" lang="pt" role="option" aria-selected="false" aria-current="false">Português</a><a href="../id/nova/" hreflang="id" lang="id" role="option" aria-selected="false" aria-current="false">Indonesia</a><a href="../ur/nova/" hreflang="ur" lang="ur" role="option" aria-selected="false" aria-current="false">اردو</a><a href="../fa/nova/" hreflang="fa" lang="fa" role="option" aria-selected="false" aria-current="false">فارسی</a><a href="../hi/nova/" hreflang="hi" lang="hi" role="option" aria-selected="false" aria-current="false">हिन्दी</a><a href="../zh/nova/" hreflang="zh" lang="zh" role="option" aria-selected="false" aria-current="false">中文</a><a href="../ja/nova/" hreflang="ja" lang="ja" role="option" aria-selected="false" aria-current="false">日本語</a><a href="../ko/nova/" hreflang="ko" lang="ko" role="option" aria-selected="false" aria-current="false">한국어</a>
+        </div>
+      </details>
       <button type="button" class="theme-btn" id="theme-toggle" data-label-light="Light mode" data-label-dark="Dark mode" aria-label="Dark mode">
         <span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg></span>
         <span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 13.2A6.8 6.8 0 1 1 10.8 6.5 5.3 5.3 0 0 0 17.5 13.2z"/></svg></span>
@@ -42,13 +62,13 @@
 <main>
   <section class="app-hero">
     <div class="wrap-narrow">
-      <a class="back" href="../">← All apps</a>
+      <a class="back" href="../"><span class="back-chevron" aria-hidden="true"></span> All apps</a>
       <div class="app-head">
         <img class="app-icon" src="../icons/nova.png" alt="" width="88" height="88">
         <div>
           <h1 class="display">Nibras Nova Browser</h1>
           <p class="tagline">A private web browser. No ads, no analytics and no account.</p>
-          <p class="pkg-line">Package: com.nibras.nova</p>
+          <p class="pkg-line">Package: <span dir="ltr">com.nibras.nova</span></p>
           <div class="links"><a class="pill" href="https://play.google.com/store/apps/details?id=com.nibras.nova" rel="noopener noreferrer">Google Play</a><a class="pill" href="https://github.com/nibrascode/nibrasnova" rel="noopener noreferrer">Source on GitHub</a></div>
         </div>
       </div>
@@ -58,15 +78,57 @@
     <div class="wrap-narrow">
       <article class="policy-card">
         <p class="updated">Last updated: 30 October 2026</p>
-        <h2>Summary</h2>
-<p>Nibras Nova is a web browser made by NibrasCode. It has no user accounts, no ads, no analytics and no crash-reporting SDKs. History, bookmarks, tabs, settings, notes and vault items are stored only on your device. We, the developer, do not receive or store your data.</p><h2>Data on your device</h2>
-<p>Browsing history, bookmarks, open tabs, quick links, the downloads list, RSS feeds, page monitors, notes and highlights, user scripts and settings stay in a local database and app preferences. Private-tab browsing is not written to history. Vault items and backups you create are encrypted (AES-256) with a key or password that stays on your device. Android cloud backup of app data is disabled. Data leaves the device only if you export it yourself (for example a bookmark HTML file, an encrypted backup, or a Wi-Fi transfer). You can delete everything at any time: clear history, use “Panic wipe”, or uninstall the app.</p><h2>Network connections</h2>
-<p>Websites you open are contacted directly by your device, as in any browser; those sites have their own policies. What you type in the address bar is sent to the search engine you selected (DuckDuckGo by default; Google, Bing, Brave, Startpage or a custom one). If you turn on DNS-over-HTTPS, lookups go to the provider you choose (Cloudflare, Quad9 or AdGuard). A proxy, if you set one, receives your traffic. “Translate page” opens the page through Google Translate, which receives the page address. Text translation uses Google ML Kit on the device; language models are downloaded from Google once. Android System WebView may check addresses against Google Safe Browsing. RSS feeds and page monitors fetch only the addresses you add. Wi-Fi transfer runs a temporary server on your local network only while that screen is open.</p><h2>Permissions</h2>
-<p>Internet and network state: to load pages. Camera: only to scan QR codes and when a website asks for the camera (you are asked first). Microphone: only when a website asks, for example a call (you are asked first). Location: only when a website asks (you are asked first); the app itself does not collect location. Notifications: download progress, page-monitor alerts and, if you use them, optional prayer reminders (which may also use exact alarms and a boot receiver so reminders can return after a restart). Biometrics: to unlock the private vault and private tabs; fingerprint or face data never leaves Android’s secure hardware. Storage (older Android only): to save downloads. Wi-Fi state: to show your local address for Wi-Fi transfer.</p><h2>Sharing</h2>
-<p>We do not sell, rent or share personal data. We do not use your data for advertising.</p><h2>Children</h2>
-<p>The app does not collect personal information from anyone, including children. It is not directed at children under 13.</p><h2>Changes</h2>
-<p>If this policy changes, we will update the date on this page and publish the new text here.</p><h2>Contact</h2>
-<p>Questions about this policy: nibrascode@gmail.com. Developer: NibrasCode (Mahir Aliyev).</p>
+        <div class="accordion">
+        <details class="acc">
+        <summary>
+          <span class="acc-title">Summary</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Nibras Nova is a web browser made by NibrasCode. It has no user accounts, no ads, no analytics and no crash-reporting SDKs. History, bookmarks, tabs, settings, notes and vault items are stored only on your device. We, the developer, do not receive or store your data.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Data on your device</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Browsing history, bookmarks, open tabs, quick links, the downloads list, RSS feeds, page monitors, notes and highlights, user scripts and settings stay in a local database and app preferences. Private-tab browsing is not written to history. Vault items and backups you create are encrypted (AES-256) with a key or password that stays on your device. Android cloud backup of app data is disabled. Data leaves the device only if you export it yourself (for example a bookmark HTML file, an encrypted backup, or a Wi-Fi transfer). You can delete everything at any time: clear history, use “Panic wipe”, or uninstall the app.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Network connections</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Websites you open are contacted directly by your device, as in any browser; those sites have their own policies. What you type in the address bar is sent to the search engine you selected (DuckDuckGo by default; Google, Bing, Brave, Startpage or a custom one). If you turn on DNS-over-HTTPS, lookups go to the provider you choose (Cloudflare, Quad9 or AdGuard). A proxy, if you set one, receives your traffic. “Translate page” opens the page through Google Translate, which receives the page address. Text translation uses Google ML Kit on the device; language models are downloaded from Google once. Android System WebView may check addresses against Google Safe Browsing. RSS feeds and page monitors fetch only the addresses you add. Wi-Fi transfer runs a temporary server on your local network only while that screen is open.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Permissions</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Internet and network state: to load pages. Camera: only to scan QR codes and when a website asks for the camera (you are asked first). Microphone: only when a website asks, for example a call (you are asked first). Location: only when a website asks (you are asked first); the app itself does not collect location. Notifications: download progress, page-monitor alerts and, if you use them, optional prayer reminders (which may also use exact alarms and a boot receiver so reminders can return after a restart). Biometrics: to unlock the private vault and private tabs; fingerprint or face data never leaves Android’s secure hardware. Storage (older Android only): to save downloads. Wi-Fi state: to show your local address for Wi-Fi transfer.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Sharing</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>We do not sell, rent or share personal data. We do not use your data for advertising.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Children</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>The app does not collect personal information from anyone, including children. It is not directed at children under 13.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Changes</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>If this policy changes, we will update the date on this page and publish the new text here.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Contact</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Questions about this policy: nibrascode@gmail.com. Developer: NibrasCode (Mahir Aliyev).</p></div></div>
+      </details>
+        </div>
       </article>
     </div>
   </section>

@@ -11,75 +11,11 @@ OUT = ROOT  # write HTML next to css/, icons/, fonts/
 CONTACT_EMAIL = "nibrascode@gmail.com"
 DEVELOPER = "NibrasCode (Mahir Aliyev)"
 
-LANGS = ["en", "az", "ar", "tr"]
-LANG_META = {
-    "en": {"dir": "ltr", "name": "English", "locale": "en"},
-    "az": {"dir": "ltr", "name": "Azərbaycan", "locale": "az"},
-    "ar": {"dir": "rtl", "name": "العربية", "locale": "ar"},
-    "tr": {"dir": "ltr", "name": "Türkçe", "locale": "tr"},
-}
+from i18n_ui import LANGS, LANG_META, UI  # noqa: E402
+from apps import APPS as RAW_APPS  # noqa: E402
+from i18n_expand import expand_apps  # noqa: E402
 
-UI = {
-    "brand_sub": {"en": "Privacy", "az": "Məxfilik", "ar": "الخصوصية", "tr": "Gizlilik"},
-    "title_home": {
-        "en": "Privacy policies",
-        "az": "Məxfilik siyasətləri",
-        "ar": "سياسات الخصوصية",
-        "tr": "Gizlilik politikaları",
-    },
-    "kicker": {
-        "en": "NibrasCode · Mahir Aliyev",
-        "az": "NibrasCode · Mahir Aliyev",
-        "ar": "نبراس كود · ماهر علييف",
-        "tr": "NibrasCode · Mahir Aliyev",
-    },
-    "lede": {
-        "en": "A quiet home for the privacy policy of every NibrasCode app. Written to be accurate. This site has no analytics, ads or trackers.",
-        "az": "NibrasCode tətbiqlərinin məxfilik siyasətləri — bir yerdə, izləməsiz. Mətnlər tətbiqlərin real davranışına uyğun yazılıb.",
-        "ar": "موطن هادئ لسياسة الخصوصية الخاصة بكل تطبيق من تطبيقات نبراس كود. كُتبت بدقة، وهذا الموقع بلا تحليلات أو إعلانات أو أدوات تتبّع.",
-        "tr": "Her NibrasCode uygulamasının gizlilik politikası için sakin bir yer. Metinler doğru olsun diye yazıldı. Bu sitede analitik, reklam veya izleyici yoktur.",
-    },
-    "apps_heading": {"en": "Apps", "az": "Tətbiqlər", "ar": "التطبيقات", "tr": "Uygulamalar"},
-    "read_policy": {
-        "en": "Read the policy",
-        "az": "Siyasətə bax",
-        "ar": "اقرأ السياسة",
-        "tr": "Politikayı oku",
-    },
-    "back": {
-        "en": "All apps",
-        "az": "Bütün tətbiqlər",
-        "ar": "كل التطبيقات",
-        "tr": "Tüm uygulamalar",
-    },
-    "package": {"en": "Package", "az": "Paket adı", "ar": "اسم الحزمة", "tr": "Paket adı"},
-    "updated": {"en": "Last updated", "az": "Son yenilənmə", "ar": "آخر تحديث", "tr": "Son güncelleme"},
-    "play": {"en": "Google Play", "az": "Google Play", "ar": "جوجل بلاي", "tr": "Google Play"},
-    "web": {"en": "Website", "az": "Sayt", "ar": "الموقع", "tr": "Web sitesi"},
-    "github": {"en": "Source on GitHub", "az": "GitHub-da mənbə", "ar": "المصدر على GitHub", "tr": "GitHub’da kaynak"},
-    "theme_light": {"en": "Light mode", "az": "İşıqlı rejim", "ar": "الوضع الفاتح", "tr": "Açık tema"},
-    "theme_dark": {"en": "Dark mode", "az": "Qaranlıq rejim", "ar": "الوضع الداكن", "tr": "Koyu tema"},
-    "footer_dev": {
-        "en": "Developer",
-        "az": "Tərtibatçı",
-        "ar": "المطوّر",
-        "tr": "Geliştirici",
-    },
-    "footer_contact": {"en": "Contact", "az": "Əlaqə", "ar": "التواصل", "tr": "İletişim"},
-    "footer_fine": {
-        "en": "This website stores only your language and theme choice on your device. It does not set tracking cookies and does not load third-party scripts.",
-        "az": "Bu sayt yalnız dil və tema seçiminizi cihazınızda saxlayır. İzləmə çərəzləri yoxdur, üçüncü tərəf skriptləri yüklənmir.",
-        "ar": "يحفظ هذا الموقع على جهازك اختيار اللغة والمظهر فقط. لا يضع ملفات تعريف ارتباط للتتبّع ولا يحمّل سكربتات من أطراف ثالثة.",
-        "tr": "Bu site yalnızca dil ve tema seçiminizi cihazınızda saklar. İzleme çerezleri koymaz ve üçüncü taraf betikleri yüklemez.",
-    },
-    "not_found": {"en": "Page not found", "az": "Səhifə tapılmadı", "ar": "الصفحة غير موجودة", "tr": "Sayfa bulunamadı"},
-    "not_found_le": {
-        "en": "That address is not on this site. You can return to the list of privacy policies.",
-        "az": "Bu ünvan saytda yoxdur. Məxfilik siyasətlərinin siyahısına qayıda bilərsiniz.",
-        "ar": "هذا العنوان غير موجود في الموقع. يمكنك العودة إلى قائمة سياسات الخصوصية.",
-        "tr": "Bu adres sitede yok. Gizlilik politikaları listesine dönebilirsiniz.",
-    },
-}
+APPS = expand_apps(RAW_APPS)
 
 
 def esc(s: str) -> str:
@@ -88,7 +24,6 @@ def esc(s: str) -> str:
 
 def prefix_for(lang: str, page: str) -> str:
     """Relative prefix from a page to the site root."""
-    # page: "home" or "app"
     if lang == "en":
         return "" if page == "home" else "../"
     return "../" if page == "home" else "../../"
@@ -104,12 +39,13 @@ def href(lang: str, slug: str | None, from_lang: str, from_page: str) -> str:
 def asset(path: str, lang: str, page: str) -> str:
     return prefix_for(lang, page) + path
 
-from apps import APPS  # noqa: E402
 
 THEME_BOOT = """<script>(function(){var k="nibras-theme",t=null;try{t=localStorage.getItem(k)}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)})();</script>"""
 
 SUN = '''<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg>'''
 MOON = '''<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 13.2A6.8 6.8 0 1 1 10.8 6.5 5.3 5.3 0 0 0 17.5 13.2z"/></svg>'''
+CHEVRON = '''<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'''
+CHEVRON_DOWN = '''<svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'''
 
 
 def page_title(lang: str, app=None) -> str:
@@ -147,12 +83,14 @@ def head(lang: str, page: str, title: str, desc: str, canonical_path: str, hrefl
 
 def header(lang: str, page: str, slug: str | None = None) -> str:
     home = href(lang, None, lang, page)
-    tools_langs = []
+    items = []
     for l in LANGS:
         current = "true" if l == lang else "false"
-        tools_langs.append(
-            f'<a href="{href(l, slug, lang, page)}" hreflang="{LANG_META[l]["locale"]}" lang="{LANG_META[l]["locale"]}" aria-current="{current}">{esc(LANG_META[l]["name"])}</a>'
+        items.append(
+            f'<a href="{href(l, slug, lang, page)}" hreflang="{LANG_META[l]["locale"]}" lang="{LANG_META[l]["locale"]}" role="option" aria-selected="{current}" aria-current="{current}">{esc(LANG_META[l]["name"])}</a>'
         )
+    label = esc(UI["language"][lang])
+    current_name = esc(LANG_META[lang]["name"])
     return f"""<header class="site-header">
   <div class="header-inner">
     <a class="brand" href="{home}">
@@ -163,7 +101,15 @@ def header(lang: str, page: str, slug: str | None = None) -> str:
       </span>
     </a>
     <div class="header-tools">
-      <nav class="lang-switch" aria-label="Language">{''.join(tools_langs)}</nav>
+      <details class="lang-drop">
+        <summary class="lang-summary" aria-label="{label}">
+          <span class="lang-current" lang="{LANG_META[lang]['locale']}">{current_name}</span>
+          {CHEVRON_DOWN}
+        </summary>
+        <div class="lang-menu" role="listbox" aria-label="{label}">
+          {''.join(items)}
+        </div>
+      </details>
       <button type="button" class="theme-btn" id="theme-toggle" data-label-light="{esc(UI['theme_light'][lang])}" data-label-dark="{esc(UI['theme_dark'][lang])}" aria-label="{esc(UI['theme_dark'][lang])}">
         <span class="sun">{SUN}</span>
         <span class="moon">{MOON}</span>
@@ -224,15 +170,13 @@ def render_home(lang: str) -> str:
     for i, app in enumerate(APPS):
         url = href(lang, app["slug"], lang, "home")
         cards.append(f"""<a class="card" href="{url}" style="--i:{i}">
-  <div class="card-top">
-    <img class="app-icon" src="{icon_src(app['slug'], lang, 'home')}" alt="" width="64" height="64">
-    <div>
-      <h2>{esc(app['name'][lang])}</h2>
-      <p class="pkg">{esc(app['package'])}</p>
-    </div>
+  <img class="app-icon" src="{icon_src(app['slug'], lang, 'home')}" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>{esc(app['name'][lang])}</h2>
+    <p class="pkg" dir="ltr">{esc(app['package'])}</p>
+    <p class="tagline">{esc(app['tagline'][lang])}</p>
   </div>
-  <p>{esc(app['tagline'][lang])}</p>
-  <span class="more">{esc(UI['read_policy'][lang])} →</span>
+  <span class="more">{CHEVRON}<span class="sr-only">{esc(UI['read_policy'][lang])}</span></span>
 </a>""")
     return f"""{head(lang, "home", title, desc, abs_url(lang, None), hreflang_map(None))}
 <body>
@@ -261,7 +205,15 @@ def render_app(lang: str, app: dict) -> str:
     for s in app["sections"]:
         paras = s["paras"][lang]
         body = "".join(f"<p>{esc(p)}</p>" for p in paras)
-        sections_html.append(f"<h2>{esc(s['title'][lang])}</h2>\n{body}")
+        sections_html.append(
+            f"""<details class="acc">
+        <summary>
+          <span class="acc-title">{esc(s['title'][lang])}</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner">{body}</div></div>
+      </details>"""
+        )
     updated = f"{UI['updated'][lang]}: {app['updated'][lang]}"
     return f"""{head(lang, "app", title, desc, abs_url(lang, app['slug']), hreflang_map(app['slug']))}
 <body>
@@ -269,13 +221,13 @@ def render_app(lang: str, app: dict) -> str:
 <main>
   <section class="app-hero">
     <div class="wrap-narrow">
-      <a class="back" href="{href(lang, None, lang, 'app')}">← {esc(UI['back'][lang])}</a>
+      <a class="back" href="{href(lang, None, lang, 'app')}"><span class="back-chevron" aria-hidden="true"></span> {esc(UI['back'][lang])}</a>
       <div class="app-head">
         <img class="app-icon" src="{icon_src(app['slug'], lang, 'app')}" alt="" width="88" height="88">
         <div>
           <h1 class="display">{esc(app['name'][lang])}</h1>
           <p class="tagline">{esc(app['tagline'][lang])}</p>
-          <p class="pkg-line">{esc(UI['package'][lang])}: {esc(app['package'])}</p>
+          <p class="pkg-line">{esc(UI['package'][lang])}: <span dir="ltr">{esc(app['package'])}</span></p>
           {app_links(app, lang)}
         </div>
       </div>
@@ -285,7 +237,9 @@ def render_app(lang: str, app: dict) -> str:
     <div class="wrap-narrow">
       <article class="policy-card">
         <p class="updated">{esc(updated)}</p>
+        <div class="accordion">
         {''.join(sections_html)}
+        </div>
       </article>
     </div>
   </section>
@@ -294,8 +248,10 @@ def render_app(lang: str, app: dict) -> str:
 
 
 def render_404() -> str:
-    # English 404 with links to all language homes
-    links = " · ".join(f'<a href="{href(l, None, "en", "home")}">{esc(LANG_META[l]["name"])}</a>' for l in LANGS)
+    links = "".join(
+        f'<a class="pill" href="{href(l, None, "en", "home")}">{esc(LANG_META[l]["name"])}</a>'
+        for l in LANGS
+    )
     return f"""{head("en", "home", "Page not found — NibrasCode", UI["not_found_le"]["en"], "https://m.nibrascode.com/", hreflang_map(None))}
 <body>
 {header("en", "home")}
@@ -303,7 +259,7 @@ def render_404() -> str:
   <div class="wrap">
     <h1 class="display">{esc(UI["not_found"]["en"])}</h1>
     <p class="lede">{esc(UI["not_found_le"]["en"])}</p>
-    <p class="meta-row">{links}</p>
+    <p class="lang-404">{links}</p>
   </div>
 </main>
 {footer("en", "home")}"""
@@ -315,17 +271,6 @@ def write(path: Path, text: str) -> None:
 
 
 def main() -> None:
-    # CSS already has theme toggle sun/moon; add a little CSS for icon swap
-    css = (OUT / "css" / "site.css")
-    extra = """
-.theme-btn .moon{display:none}
-html[data-theme="dark"] .theme-btn .sun{display:none}
-html[data-theme="dark"] .theme-btn .moon{display:block}
-.theme-btn:focus-visible,.lang-switch a:focus-visible,.card:focus-visible,.pill:focus-visible,.brand:focus-visible{
-  outline:2px solid var(--accent);outline-offset:3px}
-"""
-    css.write_text(css.read_text(encoding="utf-8") + extra, encoding="utf-8")
-
     write(OUT / "index.html", render_home("en"))
     write(OUT / "404.html", render_404())
     for lang in LANGS:
@@ -337,7 +282,6 @@ html[data-theme="dark"] .theme-btn .moon{display:block}
             else:
                 write(OUT / lang / app["slug"] / "index.html", render_app(lang, app))
 
-    # robots + sitemap
     urls = []
     for lang in LANGS:
         urls.append(abs_url(lang, None))

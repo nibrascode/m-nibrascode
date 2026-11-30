@@ -10,9 +10,21 @@
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://m.nibrascode.com/ar/terminal/">
   <link rel="alternate" hreflang="en" href="https://m.nibrascode.com/terminal/">
-  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/terminal/">
   <link rel="alternate" hreflang="ar" href="https://m.nibrascode.com/ar/terminal/">
+  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/terminal/">
   <link rel="alternate" hreflang="tr" href="https://m.nibrascode.com/tr/terminal/">
+  <link rel="alternate" hreflang="ru" href="https://m.nibrascode.com/ru/terminal/">
+  <link rel="alternate" hreflang="fr" href="https://m.nibrascode.com/fr/terminal/">
+  <link rel="alternate" hreflang="de" href="https://m.nibrascode.com/de/terminal/">
+  <link rel="alternate" hreflang="es" href="https://m.nibrascode.com/es/terminal/">
+  <link rel="alternate" hreflang="pt" href="https://m.nibrascode.com/pt/terminal/">
+  <link rel="alternate" hreflang="id" href="https://m.nibrascode.com/id/terminal/">
+  <link rel="alternate" hreflang="ur" href="https://m.nibrascode.com/ur/terminal/">
+  <link rel="alternate" hreflang="fa" href="https://m.nibrascode.com/fa/terminal/">
+  <link rel="alternate" hreflang="hi" href="https://m.nibrascode.com/hi/terminal/">
+  <link rel="alternate" hreflang="zh" href="https://m.nibrascode.com/zh/terminal/">
+  <link rel="alternate" hreflang="ja" href="https://m.nibrascode.com/ja/terminal/">
+  <link rel="alternate" hreflang="ko" href="https://m.nibrascode.com/ko/terminal/">
   <link rel="alternate" hreflang="x-default" href="https://m.nibrascode.com/terminal/">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
@@ -31,7 +43,15 @@
       </span>
     </a>
     <div class="header-tools">
-      <nav class="lang-switch" aria-label="Language"><a href="../../terminal/" hreflang="en" lang="en" aria-current="false">English</a><a href="../../az/terminal/" hreflang="az" lang="az" aria-current="false">Azərbaycan</a><a href="../../ar/terminal/" hreflang="ar" lang="ar" aria-current="true">العربية</a><a href="../../tr/terminal/" hreflang="tr" lang="tr" aria-current="false">Türkçe</a></nav>
+      <details class="lang-drop">
+        <summary class="lang-summary" aria-label="اللغة">
+          <span class="lang-current" lang="ar">العربية</span>
+          <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="lang-menu" role="listbox" aria-label="اللغة">
+          <a href="../../terminal/" hreflang="en" lang="en" role="option" aria-selected="false" aria-current="false">English</a><a href="../../ar/terminal/" hreflang="ar" lang="ar" role="option" aria-selected="true" aria-current="true">العربية</a><a href="../../az/terminal/" hreflang="az" lang="az" role="option" aria-selected="false" aria-current="false">Azərbaycan</a><a href="../../tr/terminal/" hreflang="tr" lang="tr" role="option" aria-selected="false" aria-current="false">Türkçe</a><a href="../../ru/terminal/" hreflang="ru" lang="ru" role="option" aria-selected="false" aria-current="false">Русский</a><a href="../../fr/terminal/" hreflang="fr" lang="fr" role="option" aria-selected="false" aria-current="false">Français</a><a href="../../de/terminal/" hreflang="de" lang="de" role="option" aria-selected="false" aria-current="false">Deutsch</a><a href="../../es/terminal/" hreflang="es" lang="es" role="option" aria-selected="false" aria-current="false">Español</a><a href="../../pt/terminal/" hreflang="pt" lang="pt" role="option" aria-selected="false" aria-current="false">Português</a><a href="../../id/terminal/" hreflang="id" lang="id" role="option" aria-selected="false" aria-current="false">Indonesia</a><a href="../../ur/terminal/" hreflang="ur" lang="ur" role="option" aria-selected="false" aria-current="false">اردو</a><a href="../../fa/terminal/" hreflang="fa" lang="fa" role="option" aria-selected="false" aria-current="false">فارسی</a><a href="../../hi/terminal/" hreflang="hi" lang="hi" role="option" aria-selected="false" aria-current="false">हिन्दी</a><a href="../../zh/terminal/" hreflang="zh" lang="zh" role="option" aria-selected="false" aria-current="false">中文</a><a href="../../ja/terminal/" hreflang="ja" lang="ja" role="option" aria-selected="false" aria-current="false">日本語</a><a href="../../ko/terminal/" hreflang="ko" lang="ko" role="option" aria-selected="false" aria-current="false">한국어</a>
+        </div>
+      </details>
       <button type="button" class="theme-btn" id="theme-toggle" data-label-light="الوضع الفاتح" data-label-dark="الوضع الداكن" aria-label="الوضع الداكن">
         <span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg></span>
         <span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 13.2A6.8 6.8 0 1 1 10.8 6.5 5.3 5.3 0 0 0 17.5 13.2z"/></svg></span>
@@ -42,13 +62,13 @@
 <main>
   <section class="app-hero">
     <div class="wrap-narrow">
-      <a class="back" href="../../ar/">← كل التطبيقات</a>
+      <a class="back" href="../../ar/"><span class="back-chevron" aria-hidden="true"></span> كل التطبيقات</a>
       <div class="app-head">
         <img class="app-icon" src="../../icons/terminal.png" alt="" width="88" height="88">
         <div>
           <h1 class="display">نبراس ترمينال لينكس</h1>
           <p class="tagline">طرفيّة لينكس لأندرويد. محلية افتراضيًا؛ وأنت من يختار أي أداة عبر الإنترنت.</p>
-          <p class="pkg-line">اسم الحزمة: com.nibras.terminal</p>
+          <p class="pkg-line">اسم الحزمة: <span dir="ltr">com.nibras.terminal</span></p>
           <div class="links"><a class="pill" href="https://github.com/nibrascode/nibras-terminal" rel="noopener noreferrer">المصدر على GitHub</a></div>
         </div>
       </div>
@@ -58,16 +78,63 @@
     <div class="wrap-narrow">
       <article class="policy-card">
         <p class="updated">آخر تحديث: نوفمبر ٢٠٢٦</p>
-        <h2>خلاصة</h2>
-<p>يشغّل نبراس ترمينال بيئة لينكس على هاتفك. لا حساب ولا إعلانات ولا أدوات تحليل. تبقى الملفات والجلسات والحزم والإعدادات على جهازك. لا نشغّل خادمًا يخزن بيانات طرفيّتك.</p><h2>الشبكة</h2>
-<p>يُستخدم إذن الإنترنت لتنزيل توزيعات لينكس وحزمها من مراياها الرسمية، وللخدمات التي تبدأها بنفسك مثل SSH وgit والتنزيلات. ترى تلك الخوادم عنوان IP الخاص بك كأي تنزيل.</p><h2>ميزات اختيارية عبر الإنترنت</h2>
-<p>إذا استخدمت مواقيت الصلاة يُرسل اسم المدينة التي تختارها إلى api.aladhan.com. يُحمَّل نص القرآن من api.alquran.cloud. لا يُرسل غير ذلك. إن لم تستخدم هذه الميزات فلن تُجرى تلك الطلبات.</p><h2>الأذونات</h2>
-<p>تُطلب الكاميرا والميكروفون والموقع وجهات الاتصال وإجراء مكالمة والإشعارات فقط عند تشغيل أمر يحتاج إليها، لا عند فتح التطبيق. تظهر النتيجة في طرفيّتك ولا تُرسل إلى أي مكان ما لم يرسلها أمرُك. قد تطلب تذكيرات الصلاة والودجات إذن الإشعارات.</p><h2>نسخة المتجر ونسخة GitHub</h2>
-<p>النسخة المنشورة في المتاجر لا تتضمن قراءة الرسائل أو إرسالها ولا سجل المكالمات ولا الوصول إلى كل الملفات ولا تثبيت APK بلمسة ولا خدمة قراءة الإشعارات ولا نافذة عائمة ولا بيئة كالي/نت هانتر. النسخة الكاملة على GitHub وقد تطلب أذونات إضافية لتلك الأدوات الاختيارية. التطبيق غير مرتبط بمشاريع Alpine أو Debian أو Ubuntu أو Arch أو Fedora.</p><h2>الاستخدام من حاسوب، الأعطال والحذف</h2>
-<p>تعمل الطرفيّة البعيدة المدمجة على Wi-Fi المحلي فقط، برابط لمرة واحدة، ثم تتوقف وحدها. لا يمرّ المرور عبر خوادمنا. إن تعطل التطبيق يُحفظ ملف crash.txt على جهازك ولا يُشارك إلا إذا أرسلته أنت. ألغِ التثبيت أو امسح بيانات التطبيق من إعدادات أندرويد لحذف كل شيء. لا نحتفظ بشيء على خادم لنحذفه عن بُعد.</p><h2>الأطفال</h2>
-<p>لا يجمع التطبيق معلومات شخصية من أي شخص، بمن فيهم الأطفال. وهو غير موجّه إلى من هم دون 13 عامًا.</p><h2>التعديلات</h2>
-<p>إذا تغيّرت هذه السياسة فسنحدّث التاريخ في هذه الصفحة وننشر النص الجديد هنا.</p><h2>التواصل</h2>
-<p>أسئلة حول هذه السياسة: nibrascode@gmail.com. المطوّر: نبراس كود (ماهر علييف).</p>
+        <div class="accordion">
+        <details class="acc">
+        <summary>
+          <span class="acc-title">خلاصة</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>يشغّل نبراس ترمينال بيئة لينكس على هاتفك. لا حساب ولا إعلانات ولا أدوات تحليل. تبقى الملفات والجلسات والحزم والإعدادات على جهازك. لا نشغّل خادمًا يخزن بيانات طرفيّتك.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">الشبكة</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>يُستخدم إذن الإنترنت لتنزيل توزيعات لينكس وحزمها من مراياها الرسمية، وللخدمات التي تبدأها بنفسك مثل SSH وgit والتنزيلات. ترى تلك الخوادم عنوان IP الخاص بك كأي تنزيل.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">ميزات اختيارية عبر الإنترنت</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>إذا استخدمت مواقيت الصلاة يُرسل اسم المدينة التي تختارها إلى api.aladhan.com. يُحمَّل نص القرآن من api.alquran.cloud. لا يُرسل غير ذلك. إن لم تستخدم هذه الميزات فلن تُجرى تلك الطلبات.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">الأذونات</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>تُطلب الكاميرا والميكروفون والموقع وجهات الاتصال وإجراء مكالمة والإشعارات فقط عند تشغيل أمر يحتاج إليها، لا عند فتح التطبيق. تظهر النتيجة في طرفيّتك ولا تُرسل إلى أي مكان ما لم يرسلها أمرُك. قد تطلب تذكيرات الصلاة والودجات إذن الإشعارات.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">نسخة المتجر ونسخة GitHub</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>النسخة المنشورة في المتاجر لا تتضمن قراءة الرسائل أو إرسالها ولا سجل المكالمات ولا الوصول إلى كل الملفات ولا تثبيت APK بلمسة ولا خدمة قراءة الإشعارات ولا نافذة عائمة ولا بيئة كالي/نت هانتر. النسخة الكاملة على GitHub وقد تطلب أذونات إضافية لتلك الأدوات الاختيارية. التطبيق غير مرتبط بمشاريع Alpine أو Debian أو Ubuntu أو Arch أو Fedora.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">الاستخدام من حاسوب، الأعطال والحذف</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>تعمل الطرفيّة البعيدة المدمجة على Wi-Fi المحلي فقط، برابط لمرة واحدة، ثم تتوقف وحدها. لا يمرّ المرور عبر خوادمنا. إن تعطل التطبيق يُحفظ ملف crash.txt على جهازك ولا يُشارك إلا إذا أرسلته أنت. ألغِ التثبيت أو امسح بيانات التطبيق من إعدادات أندرويد لحذف كل شيء. لا نحتفظ بشيء على خادم لنحذفه عن بُعد.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">الأطفال</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>لا يجمع التطبيق معلومات شخصية من أي شخص، بمن فيهم الأطفال. وهو غير موجّه إلى من هم دون 13 عامًا.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">التعديلات</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>إذا تغيّرت هذه السياسة فسنحدّث التاريخ في هذه الصفحة وننشر النص الجديد هنا.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">التواصل</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>أسئلة حول هذه السياسة: nibrascode@gmail.com. المطوّر: نبراس كود (ماهر علييف).</p></div></div>
+      </details>
+        </div>
       </article>
     </div>
   </section>

@@ -10,9 +10,21 @@
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://m.nibrascode.com/">
   <link rel="alternate" hreflang="en" href="https://m.nibrascode.com/">
-  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/">
   <link rel="alternate" hreflang="ar" href="https://m.nibrascode.com/ar/">
+  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/">
   <link rel="alternate" hreflang="tr" href="https://m.nibrascode.com/tr/">
+  <link rel="alternate" hreflang="ru" href="https://m.nibrascode.com/ru/">
+  <link rel="alternate" hreflang="fr" href="https://m.nibrascode.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://m.nibrascode.com/de/">
+  <link rel="alternate" hreflang="es" href="https://m.nibrascode.com/es/">
+  <link rel="alternate" hreflang="pt" href="https://m.nibrascode.com/pt/">
+  <link rel="alternate" hreflang="id" href="https://m.nibrascode.com/id/">
+  <link rel="alternate" hreflang="ur" href="https://m.nibrascode.com/ur/">
+  <link rel="alternate" hreflang="fa" href="https://m.nibrascode.com/fa/">
+  <link rel="alternate" hreflang="hi" href="https://m.nibrascode.com/hi/">
+  <link rel="alternate" hreflang="zh" href="https://m.nibrascode.com/zh/">
+  <link rel="alternate" hreflang="ja" href="https://m.nibrascode.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://m.nibrascode.com/ko/">
   <link rel="alternate" hreflang="x-default" href="https://m.nibrascode.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -31,7 +43,15 @@
       </span>
     </a>
     <div class="header-tools">
-      <nav class="lang-switch" aria-label="Language"><a href="./" hreflang="en" lang="en" aria-current="true">English</a><a href="az/" hreflang="az" lang="az" aria-current="false">Azərbaycan</a><a href="ar/" hreflang="ar" lang="ar" aria-current="false">العربية</a><a href="tr/" hreflang="tr" lang="tr" aria-current="false">Türkçe</a></nav>
+      <details class="lang-drop">
+        <summary class="lang-summary" aria-label="Language">
+          <span class="lang-current" lang="en">English</span>
+          <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="lang-menu" role="listbox" aria-label="Language">
+          <a href="./" hreflang="en" lang="en" role="option" aria-selected="true" aria-current="true">English</a><a href="ar/" hreflang="ar" lang="ar" role="option" aria-selected="false" aria-current="false">العربية</a><a href="az/" hreflang="az" lang="az" role="option" aria-selected="false" aria-current="false">Azərbaycan</a><a href="tr/" hreflang="tr" lang="tr" role="option" aria-selected="false" aria-current="false">Türkçe</a><a href="ru/" hreflang="ru" lang="ru" role="option" aria-selected="false" aria-current="false">Русский</a><a href="fr/" hreflang="fr" lang="fr" role="option" aria-selected="false" aria-current="false">Français</a><a href="de/" hreflang="de" lang="de" role="option" aria-selected="false" aria-current="false">Deutsch</a><a href="es/" hreflang="es" lang="es" role="option" aria-selected="false" aria-current="false">Español</a><a href="pt/" hreflang="pt" lang="pt" role="option" aria-selected="false" aria-current="false">Português</a><a href="id/" hreflang="id" lang="id" role="option" aria-selected="false" aria-current="false">Indonesia</a><a href="ur/" hreflang="ur" lang="ur" role="option" aria-selected="false" aria-current="false">اردو</a><a href="fa/" hreflang="fa" lang="fa" role="option" aria-selected="false" aria-current="false">فارسی</a><a href="hi/" hreflang="hi" lang="hi" role="option" aria-selected="false" aria-current="false">हिन्दी</a><a href="zh/" hreflang="zh" lang="zh" role="option" aria-selected="false" aria-current="false">中文</a><a href="ja/" hreflang="ja" lang="ja" role="option" aria-selected="false" aria-current="false">日本語</a><a href="ko/" hreflang="ko" lang="ko" role="option" aria-selected="false" aria-current="false">한국어</a>
+        </div>
+      </details>
       <button type="button" class="theme-btn" id="theme-toggle" data-label-light="Light mode" data-label-dark="Dark mode" aria-label="Dark mode">
         <span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg></span>
         <span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 13.2A6.8 6.8 0 1 1 10.8 6.5 5.3 5.3 0 0 0 17.5 13.2z"/></svg></span>
@@ -43,7 +63,7 @@
   <div class="wrap">
     <h1 class="display">Page not found</h1>
     <p class="lede">That address is not on this site. You can return to the list of privacy policies.</p>
-    <p class="meta-row"><a href="./">English</a> · <a href="az/">Azərbaycan</a> · <a href="ar/">العربية</a> · <a href="tr/">Türkçe</a></p>
+    <p class="lang-404"><a class="pill" href="./">English</a><a class="pill" href="ar/">العربية</a><a class="pill" href="az/">Azərbaycan</a><a class="pill" href="tr/">Türkçe</a><a class="pill" href="ru/">Русский</a><a class="pill" href="fr/">Français</a><a class="pill" href="de/">Deutsch</a><a class="pill" href="es/">Español</a><a class="pill" href="pt/">Português</a><a class="pill" href="id/">Indonesia</a><a class="pill" href="ur/">اردو</a><a class="pill" href="fa/">فارسی</a><a class="pill" href="hi/">हिन्दी</a><a class="pill" href="zh/">中文</a><a class="pill" href="ja/">日本語</a><a class="pill" href="ko/">한국어</a></p>
   </div>
 </main>
 <footer class="site-footer">

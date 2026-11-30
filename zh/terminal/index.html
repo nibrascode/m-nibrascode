@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nibras Terminal Linux — 隐私</title>
+  <meta name="description" content="面向 Android 的 Linux 终端。默认在本地运行；是否使用在线工具由您决定。">
+  <meta name="theme-color" content="#1d4a3c" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10120e" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://m.nibrascode.com/zh/terminal/">
+  <link rel="alternate" hreflang="en" href="https://m.nibrascode.com/terminal/">
+  <link rel="alternate" hreflang="ar" href="https://m.nibrascode.com/ar/terminal/">
+  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/terminal/">
+  <link rel="alternate" hreflang="tr" href="https://m.nibrascode.com/tr/terminal/">
+  <link rel="alternate" hreflang="ru" href="https://m.nibrascode.com/ru/terminal/">
+  <link rel="alternate" hreflang="fr" href="https://m.nibrascode.com/fr/terminal/">
+  <link rel="alternate" hreflang="de" href="https://m.nibrascode.com/de/terminal/">
+  <link rel="alternate" hreflang="es" href="https://m.nibrascode.com/es/terminal/">
+  <link rel="alternate" hreflang="pt" href="https://m.nibrascode.com/pt/terminal/">
+  <link rel="alternate" hreflang="id" href="https://m.nibrascode.com/id/terminal/">
+  <link rel="alternate" hreflang="ur" href="https://m.nibrascode.com/ur/terminal/">
+  <link rel="alternate" hreflang="fa" href="https://m.nibrascode.com/fa/terminal/">
+  <link rel="alternate" hreflang="hi" href="https://m.nibrascode.com/hi/terminal/">
+  <link rel="alternate" hreflang="zh" href="https://m.nibrascode.com/zh/terminal/">
+  <link rel="alternate" hreflang="ja" href="https://m.nibrascode.com/ja/terminal/">
+  <link rel="alternate" hreflang="ko" href="https://m.nibrascode.com/ko/terminal/">
+  <link rel="alternate" hreflang="x-default" href="https://m.nibrascode.com/terminal/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <link rel="preload" href="../../fonts/InstrumentSans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/site.css">
+  <script>(function(){var k="nibras-theme",t=null;try{t=localStorage.getItem(k)}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)})();</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../../zh/">
+      <span class="brand-mark">m</span>
+      <span class="brand-text">
+        <span class="brand-name">NibrasCode</span>
+        <span class="brand-sub">隐私</span>
+      </span>
+    </a>
+    <div class="header-tools">
+      <details class="lang-drop">
+        <summary class="lang-summary" aria-label="语言">
+          <span class="lang-current" lang="zh">中文</span>
+          <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="lang-menu" role="listbox" aria-label="语言">
+          <a href="../../terminal/" hreflang="en" lang="en" role="option" aria-selected="false" aria-current="false">English</a><a href="../../ar/terminal/" hreflang="ar" lang="ar" role="option" aria-selected="false" aria-current="false">العربية</a><a href="../../az/terminal/" hreflang="az" lang="az" role="option" aria-selected="false" aria-current="false">Azərbaycan</a><a href="../../tr/terminal/" hreflang="tr" lang="tr" role="option" aria-selected="false" aria-current="false">Türkçe</a><a href="../../ru/terminal/" hreflang="ru" lang="ru" role="option" aria-selected="false" aria-current="false">Русский</a><a href="../../fr/terminal/" hreflang="fr" lang="fr" role="option" aria-selected="false" aria-current="false">Français</a><a href="../../de/terminal/" hreflang="de" lang="de" role="option" aria-selected="false" aria-current="false">Deutsch</a><a href="../../es/terminal/" hreflang="es" lang="es" role="option" aria-selected="false" aria-current="false">Español</a><a href="../../pt/terminal/" hreflang="pt" lang="pt" role="option" aria-selected="false" aria-current="false">Português</a><a href="../../id/terminal/" hreflang="id" lang="id" role="option" aria-selected="false" aria-current="false">Indonesia</a><a href="../../ur/terminal/" hreflang="ur" lang="ur" role="option" aria-selected="false" aria-current="false">اردو</a><a href="../../fa/terminal/" hreflang="fa" lang="fa" role="option" aria-selected="false" aria-current="false">فارسی</a><a href="../../hi/terminal/" hreflang="hi" lang="hi" role="option" aria-selected="false" aria-current="false">हिन्दी</a><a href="../../zh/terminal/" hreflang="zh" lang="zh" role="option" aria-selected="true" aria-current="true">中文</a><a href="../../ja/terminal/" hreflang="ja" lang="ja" role="option" aria-selected="false" aria-current="false">日本語</a><a href="../../ko/terminal/" hreflang="ko" lang="ko" role="option" aria-selected="false" aria-current="false">한국어</a>
+        </div>
+      </details>
+      <button type="button" class="theme-btn" id="theme-toggle" data-label-light="浅色模式" data-label-dark="深色模式" aria-label="深色模式">
+        <span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg></span>
+        <span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 13.2A6.8 6.8 0 1 1 10.8 6.5 5.3 5.3 0 0 0 17.5 13.2z"/></svg></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="app-hero">
+    <div class="wrap-narrow">
+      <a class="back" href="../../zh/"><span class="back-chevron" aria-hidden="true"></span> 全部应用</a>
+      <div class="app-head">
+        <img class="app-icon" src="../../icons/terminal.png" alt="" width="88" height="88">
+        <div>
+          <h1 class="display">Nibras Terminal Linux</h1>
+          <p class="tagline">面向 Android 的 Linux 终端。默认在本地运行；是否使用在线工具由您决定。</p>
+          <p class="pkg-line">应用包名: <span dir="ltr">com.nibras.terminal</span></p>
+          <div class="links"><a class="pill" href="https://github.com/nibrascode/nibras-terminal" rel="noopener noreferrer">GitHub 上的源码</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="policy">
+    <div class="wrap-narrow">
+      <article class="policy-card">
+        <p class="updated">最近更新: 2026年11月</p>
+        <div class="accordion">
+        <details class="acc">
+        <summary>
+          <span class="acc-title">概要</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Nibras Terminal 在手机上运行 Linux 环境。没有账户、广告和分析 SDK。文件、会话、已安装的软件包和编辑器设置留在您的设备上。开发者并不运营用于存储您终端数据的服务器。</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">网络</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>网络权限用于从官方镜像下载 Linux 发行版和软件包，以及供您自己启动的服务使用，例如 SSH、git 和下载。这些服务器会看到您的 IP 地址，与任何下载相同。</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">可选的在线功能</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>若您使用礼拜时间，所选城市会发送到 api.aladhan.com。古兰经文本从 api.alquran.cloud 加载。不会发送关于您的其他信息。若不使用这些功能，就不会发出这些请求。</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">权限</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>相机、麦克风、位置、联系人、拨打电话、通知及类似权限，仅在您运行需要它们的命令时才会申请，而不是在应用打开时。结果只显示在您的终端中，不会被发送到别处，除非您自己的命令将其发出。礼拜提醒和小组件可能会申请显示通知的权限。</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">商店版与 GitHub 构建</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>在应用商店发布的版本不包含读取或发送短信、通话记录、访问全部文件、一键安装 APK、通知读取服务、悬浮窗，也不包含 Kali/NetHunter 环境。功能完整的构建仍在 GitHub 上，并可能为这些可选工具申请额外权限。本应用与 Alpine、Debian、Ubuntu、Arch 或 Fedora 项目无关。</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">从电脑使用、崩溃与删除</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>内置的远程终端仅在您的本地 Wi-Fi 上工作，使用一次性链接并会自行停止。流量不会经过开发者的服务器。若应用崩溃，会在设备上保存 crash.txt 文件，只有在您亲自发送时才会分享。卸载应用，或使用 Android 设置 → 应用 → Nibras Terminal → 存储，即可清除其全部数据。因为我们的任何服务器上都没有您的数据，所以也没有可由我们远程删除的内容。</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">儿童</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>本应用不会向任何人（包括儿童）收集个人信息。它不以 13 岁以下儿童为对象。</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">变更</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>若本政策变更，我们将更新本页日期并在此发布新文本。</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">联系</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>有关本政策的问题：nibrascode@gmail.com。开发者：NibrasCode（Mahir Aliyev）。</p></div></div>
+      </details>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div><strong>开发者:</strong> NibrasCode (Mahir Aliyev)</div>
+      <div><strong>联系:</strong> <a href="mailto:nibrascode@gmail.com">nibrascode@gmail.com</a></div>
+    </div>
+    <div>m.nibrascode.com</div>
+  </div>
+  <div class="wrap"><p class="fine">本站仅在您的设备上保存语言和主题选择。不设置跟踪 Cookie，也不加载第三方脚本。</p></div>
+</footer>
+<script src="../../js/site.js" defer></script>
+</body>
+</html>

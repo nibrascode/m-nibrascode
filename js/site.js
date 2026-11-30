@@ -14,8 +14,19 @@
     }
   }
   document.addEventListener("click", function (e) {
-    var btn = e.target.closest && e.target.closest("#theme-toggle");
-    if (!btn) return;
-    set(current() === "dark" ? "light" : "dark");
+    var themeBtn = e.target.closest && e.target.closest("#theme-toggle");
+    if (themeBtn) {
+      set(current() === "dark" ? "light" : "dark");
+      return;
+    }
+    document.querySelectorAll("details.lang-drop[open]").forEach(function (d) {
+      if (!d.contains(e.target)) d.removeAttribute("open");
+    });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    document.querySelectorAll("details.lang-drop[open]").forEach(function (d) {
+      d.removeAttribute("open");
+    });
   });
 })();

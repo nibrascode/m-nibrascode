@@ -10,9 +10,21 @@
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://m.nibrascode.com/az/">
   <link rel="alternate" hreflang="en" href="https://m.nibrascode.com/">
-  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/">
   <link rel="alternate" hreflang="ar" href="https://m.nibrascode.com/ar/">
+  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/">
   <link rel="alternate" hreflang="tr" href="https://m.nibrascode.com/tr/">
+  <link rel="alternate" hreflang="ru" href="https://m.nibrascode.com/ru/">
+  <link rel="alternate" hreflang="fr" href="https://m.nibrascode.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://m.nibrascode.com/de/">
+  <link rel="alternate" hreflang="es" href="https://m.nibrascode.com/es/">
+  <link rel="alternate" hreflang="pt" href="https://m.nibrascode.com/pt/">
+  <link rel="alternate" hreflang="id" href="https://m.nibrascode.com/id/">
+  <link rel="alternate" hreflang="ur" href="https://m.nibrascode.com/ur/">
+  <link rel="alternate" hreflang="fa" href="https://m.nibrascode.com/fa/">
+  <link rel="alternate" hreflang="hi" href="https://m.nibrascode.com/hi/">
+  <link rel="alternate" hreflang="zh" href="https://m.nibrascode.com/zh/">
+  <link rel="alternate" hreflang="ja" href="https://m.nibrascode.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://m.nibrascode.com/ko/">
   <link rel="alternate" hreflang="x-default" href="https://m.nibrascode.com/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -31,7 +43,15 @@
       </span>
     </a>
     <div class="header-tools">
-      <nav class="lang-switch" aria-label="Language"><a href="../" hreflang="en" lang="en" aria-current="false">English</a><a href="../az/" hreflang="az" lang="az" aria-current="true">Azərbaycan</a><a href="../ar/" hreflang="ar" lang="ar" aria-current="false">العربية</a><a href="../tr/" hreflang="tr" lang="tr" aria-current="false">Türkçe</a></nav>
+      <details class="lang-drop">
+        <summary class="lang-summary" aria-label="Dil">
+          <span class="lang-current" lang="az">Azərbaycan</span>
+          <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="lang-menu" role="listbox" aria-label="Dil">
+          <a href="../" hreflang="en" lang="en" role="option" aria-selected="false" aria-current="false">English</a><a href="../ar/" hreflang="ar" lang="ar" role="option" aria-selected="false" aria-current="false">العربية</a><a href="../az/" hreflang="az" lang="az" role="option" aria-selected="true" aria-current="true">Azərbaycan</a><a href="../tr/" hreflang="tr" lang="tr" role="option" aria-selected="false" aria-current="false">Türkçe</a><a href="../ru/" hreflang="ru" lang="ru" role="option" aria-selected="false" aria-current="false">Русский</a><a href="../fr/" hreflang="fr" lang="fr" role="option" aria-selected="false" aria-current="false">Français</a><a href="../de/" hreflang="de" lang="de" role="option" aria-selected="false" aria-current="false">Deutsch</a><a href="../es/" hreflang="es" lang="es" role="option" aria-selected="false" aria-current="false">Español</a><a href="../pt/" hreflang="pt" lang="pt" role="option" aria-selected="false" aria-current="false">Português</a><a href="../id/" hreflang="id" lang="id" role="option" aria-selected="false" aria-current="false">Indonesia</a><a href="../ur/" hreflang="ur" lang="ur" role="option" aria-selected="false" aria-current="false">اردو</a><a href="../fa/" hreflang="fa" lang="fa" role="option" aria-selected="false" aria-current="false">فارسی</a><a href="../hi/" hreflang="hi" lang="hi" role="option" aria-selected="false" aria-current="false">हिन्दी</a><a href="../zh/" hreflang="zh" lang="zh" role="option" aria-selected="false" aria-current="false">中文</a><a href="../ja/" hreflang="ja" lang="ja" role="option" aria-selected="false" aria-current="false">日本語</a><a href="../ko/" hreflang="ko" lang="ko" role="option" aria-selected="false" aria-current="false">한국어</a>
+        </div>
+      </details>
       <button type="button" class="theme-btn" id="theme-toggle" data-label-light="İşıqlı rejim" data-label-dark="Qaranlıq rejim" aria-label="Qaranlıq rejim">
         <span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg></span>
         <span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 13.2A6.8 6.8 0 1 1 10.8 6.5 5.3 5.3 0 0 0 17.5 13.2z"/></svg></span>
@@ -50,195 +70,157 @@
   <section class="wrap" aria-label="Tətbiqlər">
     <div class="grid">
       <a class="card" href="../az/nova/" style="--i:0">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/nova.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Nova Browser</h2>
-      <p class="pkg">com.nibras.nova</p>
-    </div>
+  <img class="app-icon" src="../icons/nova.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Nova Browser</h2>
+    <p class="pkg" dir="ltr">com.nibras.nova</p>
+    <p class="tagline">Məxfi veb-brauzer. Reklam, analitika və hesab yoxdur.</p>
   </div>
-  <p>Məxfi veb-brauzer. Reklam, analitika və hesab yoxdur.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/terminal/" style="--i:1">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/terminal.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Terminal Linux</h2>
-      <p class="pkg">com.nibras.terminal</p>
-    </div>
+  <img class="app-icon" src="../icons/terminal.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Terminal Linux</h2>
+    <p class="pkg" dir="ltr">com.nibras.terminal</p>
+    <p class="tagline">Android üçün Linux terminalı. Əsasən lokal işləyir; onlayn alətləri siz seçirsiniz.</p>
   </div>
-  <p>Android üçün Linux terminalı. Əsasən lokal işləyir; onlayn alətləri siz seçirsiniz.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/pdf/" style="--i:2">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/pdf.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras PDF</h2>
-      <p class="pkg">com.nibras.pdf</p>
-    </div>
+  <img class="app-icon" src="../icons/pdf.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras PDF</h2>
+    <p class="pkg" dir="ltr">com.nibras.pdf</p>
+    <p class="tagline">İstəyə bağlı giriş və abunəlikləri olan PDF redaktoru.</p>
   </div>
-  <p>İstəyə bağlı giriş və abunəlikləri olan PDF redaktoru.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/scan/" style="--i:3">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/scan.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Scan</h2>
-      <p class="pkg">com.nibras.scan</p>
-    </div>
+  <img class="app-icon" src="../icons/scan.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Scan</h2>
+    <p class="pkg" dir="ltr">com.nibras.scan</p>
+    <p class="tagline">Sənəd skaneri. Səhifələr cihazınızda işlənir və saxlanılır.</p>
   </div>
-  <p>Sənəd skaneri. Səhifələr cihazınızda işlənir və saxlanılır.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/code-lab/" style="--i:4">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/code-lab.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Code Lab</h2>
-      <p class="pkg">com.nibras.codelab</p>
-    </div>
+  <img class="app-icon" src="../icons/code-lab.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Code Lab</h2>
+    <p class="pkg" dir="ltr">com.nibras.codelab</p>
+    <p class="tagline">Telefonda kod öyrənib işlədin. İstəyə bağlı AI sizin verdiyiniz açarla işləyir.</p>
   </div>
-  <p>Telefonda kod öyrənib işlədin. İstəyə bağlı AI sizin verdiyiniz açarla işləyir.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/tercume/" style="--i:5">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/tercume.png" alt="" width="64" height="64">
-    <div>
-      <h2>Quran Tərcümə</h2>
-      <p class="pkg">com.nibras.tercume</p>
-    </div>
+  <img class="app-icon" src="../icons/tercume.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Quran Tərcümə</h2>
+    <p class="pkg" dir="ltr">com.nibras.tercume</p>
+    <p class="tagline">NibrasCode-un Quran tərcümə tətbiqi.</p>
   </div>
-  <p>NibrasCode-un Quran tərcümə tətbiqi.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/qr/" style="--i:6">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/qr.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras QR</h2>
-      <p class="pkg">com.nibras.qr</p>
-    </div>
+  <img class="app-icon" src="../icons/qr.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras QR</h2>
+    <p class="pkg" dir="ltr">com.nibras.qr</p>
+    <p class="tagline">QR və barkodları cihazınızda yaradın, dizayn edin və skan edin; istəyə bağlı Pro sinxronu var.</p>
   </div>
-  <p>QR və barkodları cihazınızda yaradın, dizayn edin və skan edin; istəyə bağlı Pro sinxronu var.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/mushafuk/" style="--i:7">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/mushafuk.png" alt="" width="64" height="64">
-    <div>
-      <h2>Mushafuk – Quran</h2>
-      <p class="pkg">com.nibras.mushafuk</p>
-    </div>
+  <img class="app-icon" src="../icons/mushafuk.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Mushafuk – Quran</h2>
+    <p class="pkg" dir="ltr">com.nibras.mushafuk</p>
+    <p class="tagline">İstəyə bağlı, cihazda işləyən oxunuş yoxlaması olan Quran oxuyucusu.</p>
   </div>
-  <p>İstəyə bağlı, cihazda işləyən oxunuş yoxlaması olan Quran oxuyucusu.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/arbaun/" style="--i:8">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/arbaun.png" alt="" width="64" height="64">
-    <div>
-      <h2>Ər-bəin ən-Nəvəvi</h2>
-      <p class="pkg">com.nibras.arbaun</p>
-    </div>
+  <img class="app-icon" src="../icons/arbaun.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Ər-bəin ən-Nəvəvi</h2>
+    <p class="pkg" dir="ltr">com.nibras.arbaun</p>
+    <p class="tagline">İmam Nəvəvinin qırx hədisi və İbn Rəcəbin əlavələri.</p>
   </div>
-  <p>İmam Nəvəvinin qırx hədisi və İbn Rəcəbin əlavələri.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/tasheeh/" style="--i:9">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/tasheeh.png" alt="" width="64" height="64">
-    <div>
-      <h2>Tasheeh</h2>
-      <p class="pkg">online.mushafuk.quran</p>
-    </div>
+  <img class="app-icon" src="../icons/tasheeh.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Tasheeh</h2>
+    <p class="pkg" dir="ltr">online.mushafuk.quran</p>
+    <p class="tagline">Oxunuş məşqi: nitq tanıması cihazınızda işləyir.</p>
   </div>
-  <p>Oxunuş məşqi: nitq tanıması cihazınızda işləyir.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/note/" style="--i:10">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/note.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Note</h2>
-      <p class="pkg">com.nibras.note</p>
-    </div>
+  <img class="app-icon" src="../icons/note.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Note</h2>
+    <p class="pkg" dir="ltr">com.nibras.note</p>
+    <p class="tagline">Telefonunuzda dəftər. Yazdıqlarınız yalnız cihazınızda qalır.</p>
   </div>
-  <p>Telefonunuzda dəftər. Yazdıqlarınız yalnız cihazınızda qalır.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/pdf-reader/" style="--i:11">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/pdf-reader.png" alt="" width="64" height="64">
-    <div>
-      <h2>PDF Reader &amp; Editor – Nibras</h2>
-      <p class="pkg">com.nibrascode.pdf</p>
-    </div>
+  <img class="app-icon" src="../icons/pdf-reader.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>PDF Reader &amp; Editor – Nibras</h2>
+    <p class="pkg" dir="ltr">com.nibrascode.pdf</p>
+    <p class="tagline">PDF oxuyun və işarələyin. İstəyə bağlı OCR cihazınızda işləyir.</p>
   </div>
-  <p>PDF oxuyun və işarələyin. İstəyə bağlı OCR cihazınızda işləyir.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/plans/" style="--i:12">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/plans.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Plans (Cədvəl)</h2>
-      <p class="pkg">com.nibras.plans</p>
-    </div>
+  <img class="app-icon" src="../icons/plans.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Plans (Cədvəl)</h2>
+    <p class="pkg" dir="ltr">com.nibras.plans</p>
+    <p class="tagline">Lokal planlaşdırıcı və cədvəl. Planlarınız cihazınızda qalır.</p>
   </div>
-  <p>Lokal planlaşdırıcı və cədvəl. Planlarınız cihazınızda qalır.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/mind/" style="--i:13">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/mind.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Mind</h2>
-      <p class="pkg">com.nibras.mind</p>
-    </div>
+  <img class="app-icon" src="../icons/mind.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Mind</h2>
+    <p class="pkg" dir="ltr">com.nibras.mind</p>
+    <p class="tagline">Sxemlər və zehn xəritələri yalnız cihazınızda saxlanılır.</p>
   </div>
-  <p>Sxemlər və zehn xəritələri yalnız cihazınızda saxlanılır.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/arabic/" style="--i:14">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/arabic.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Arabic</h2>
-      <p class="pkg">com.nibrasarabic.app</p>
-    </div>
+  <img class="app-icon" src="../icons/arabic.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Arabic</h2>
+    <p class="pkg" dir="ltr">com.nibrasarabic.app</p>
+    <p class="tagline">Ərəb dilini cihazınızda öyrənin; istəyə bağlı AI köməkçisi var.</p>
   </div>
-  <p>Ərəb dilini cihazınızda öyrənin; istəyə bağlı AI köməkçisi var.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/fatawa/" style="--i:15">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/fatawa.png" alt="" width="64" height="64">
-    <div>
-      <h2>Məcmuul-Fətava</h2>
-      <p class="pkg">com.nibrascode.fatawa</p>
-    </div>
+  <img class="app-icon" src="../icons/fatawa.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Məcmuul-Fətava</h2>
+    <p class="pkg" dir="ltr">com.nibrascode.fatawa</p>
+    <p class="tagline">Məcmuul-Fətavanın tam oflayn kitabxanası.</p>
   </div>
-  <p>Məcmuul-Fətavanın tam oflayn kitabxanası.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/docs/" style="--i:16">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/docs.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Docs</h2>
-      <p class="pkg">com.nibras.docs</p>
-    </div>
+  <img class="app-icon" src="../icons/docs.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Docs</h2>
+    <p class="pkg" dir="ltr">com.nibras.docs</p>
+    <p class="tagline">Əvvəlcə oflayn işləyən sənəd redaktoru; istəyə bağlı bulud sinxronu və abunəliklər var.</p>
   </div>
-  <p>Əvvəlcə oflayn işləyən sənəd redaktoru; istəyə bağlı bulud sinxronu və abunəliklər var.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/media-converter/" style="--i:17">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/media-converter.png" alt="" width="64" height="64">
-    <div>
-      <h2>Nibras Media Converter</h2>
-      <p class="pkg">com.nibrascode.mediaconverter</p>
-    </div>
+  <img class="app-icon" src="../icons/media-converter.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Nibras Media Converter</h2>
+    <p class="pkg" dir="ltr">com.nibrascode.mediaconverter</p>
+    <p class="tagline">Video və şəkilləri cihazınızda, internetsiz çevirin və sıxışdırın.</p>
   </div>
-  <p>Video və şəkilləri cihazınızda, internetsiz çevirin və sıxışdırın.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a><a class="card" href="../az/ziruv/" style="--i:18">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/ziruv.png" alt="" width="64" height="64">
-    <div>
-      <h2>Ziruv</h2>
-      <p class="pkg">com.nibras.ziruv</p>
-    </div>
+  <img class="app-icon" src="../icons/ziruv.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>Ziruv</h2>
+    <p class="pkg" dir="ltr">com.nibras.ziruv</p>
+    <p class="tagline">AI köməkçi. Hesabsız istifadə oluna bilər; göndərdiyiniz mesajlar cavab hazırlamaq üçün işlədilir.</p>
   </div>
-  <p>AI köməkçi. Hesabsız istifadə oluna bilər; göndərdiyiniz mesajlar cavab hazırlamaq üçün işlədilir.</p>
-  <span class="more">Siyasətə bax →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">Siyasətə bax</span></span>
 </a>
     </div>
   </section>

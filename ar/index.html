@@ -10,9 +10,21 @@
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://m.nibrascode.com/ar/">
   <link rel="alternate" hreflang="en" href="https://m.nibrascode.com/">
-  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/">
   <link rel="alternate" hreflang="ar" href="https://m.nibrascode.com/ar/">
+  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/">
   <link rel="alternate" hreflang="tr" href="https://m.nibrascode.com/tr/">
+  <link rel="alternate" hreflang="ru" href="https://m.nibrascode.com/ru/">
+  <link rel="alternate" hreflang="fr" href="https://m.nibrascode.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://m.nibrascode.com/de/">
+  <link rel="alternate" hreflang="es" href="https://m.nibrascode.com/es/">
+  <link rel="alternate" hreflang="pt" href="https://m.nibrascode.com/pt/">
+  <link rel="alternate" hreflang="id" href="https://m.nibrascode.com/id/">
+  <link rel="alternate" hreflang="ur" href="https://m.nibrascode.com/ur/">
+  <link rel="alternate" hreflang="fa" href="https://m.nibrascode.com/fa/">
+  <link rel="alternate" hreflang="hi" href="https://m.nibrascode.com/hi/">
+  <link rel="alternate" hreflang="zh" href="https://m.nibrascode.com/zh/">
+  <link rel="alternate" hreflang="ja" href="https://m.nibrascode.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://m.nibrascode.com/ko/">
   <link rel="alternate" hreflang="x-default" href="https://m.nibrascode.com/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -31,7 +43,15 @@
       </span>
     </a>
     <div class="header-tools">
-      <nav class="lang-switch" aria-label="Language"><a href="../" hreflang="en" lang="en" aria-current="false">English</a><a href="../az/" hreflang="az" lang="az" aria-current="false">Azərbaycan</a><a href="../ar/" hreflang="ar" lang="ar" aria-current="true">العربية</a><a href="../tr/" hreflang="tr" lang="tr" aria-current="false">Türkçe</a></nav>
+      <details class="lang-drop">
+        <summary class="lang-summary" aria-label="اللغة">
+          <span class="lang-current" lang="ar">العربية</span>
+          <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="lang-menu" role="listbox" aria-label="اللغة">
+          <a href="../" hreflang="en" lang="en" role="option" aria-selected="false" aria-current="false">English</a><a href="../ar/" hreflang="ar" lang="ar" role="option" aria-selected="true" aria-current="true">العربية</a><a href="../az/" hreflang="az" lang="az" role="option" aria-selected="false" aria-current="false">Azərbaycan</a><a href="../tr/" hreflang="tr" lang="tr" role="option" aria-selected="false" aria-current="false">Türkçe</a><a href="../ru/" hreflang="ru" lang="ru" role="option" aria-selected="false" aria-current="false">Русский</a><a href="../fr/" hreflang="fr" lang="fr" role="option" aria-selected="false" aria-current="false">Français</a><a href="../de/" hreflang="de" lang="de" role="option" aria-selected="false" aria-current="false">Deutsch</a><a href="../es/" hreflang="es" lang="es" role="option" aria-selected="false" aria-current="false">Español</a><a href="../pt/" hreflang="pt" lang="pt" role="option" aria-selected="false" aria-current="false">Português</a><a href="../id/" hreflang="id" lang="id" role="option" aria-selected="false" aria-current="false">Indonesia</a><a href="../ur/" hreflang="ur" lang="ur" role="option" aria-selected="false" aria-current="false">اردو</a><a href="../fa/" hreflang="fa" lang="fa" role="option" aria-selected="false" aria-current="false">فارسی</a><a href="../hi/" hreflang="hi" lang="hi" role="option" aria-selected="false" aria-current="false">हिन्दी</a><a href="../zh/" hreflang="zh" lang="zh" role="option" aria-selected="false" aria-current="false">中文</a><a href="../ja/" hreflang="ja" lang="ja" role="option" aria-selected="false" aria-current="false">日本語</a><a href="../ko/" hreflang="ko" lang="ko" role="option" aria-selected="false" aria-current="false">한국어</a>
+        </div>
+      </details>
       <button type="button" class="theme-btn" id="theme-toggle" data-label-light="الوضع الفاتح" data-label-dark="الوضع الداكن" aria-label="الوضع الداكن">
         <span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg></span>
         <span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 13.2A6.8 6.8 0 1 1 10.8 6.5 5.3 5.3 0 0 0 17.5 13.2z"/></svg></span>
@@ -50,195 +70,157 @@
   <section class="wrap" aria-label="التطبيقات">
     <div class="grid">
       <a class="card" href="../ar/nova/" style="--i:0">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/nova.png" alt="" width="64" height="64">
-    <div>
-      <h2>متصفح نبراس نوفا</h2>
-      <p class="pkg">com.nibras.nova</p>
-    </div>
+  <img class="app-icon" src="../icons/nova.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>متصفح نبراس نوفا</h2>
+    <p class="pkg" dir="ltr">com.nibras.nova</p>
+    <p class="tagline">متصفح ويب خاص. بلا إعلانات ولا تحليلات ولا حساب.</p>
   </div>
-  <p>متصفح ويب خاص. بلا إعلانات ولا تحليلات ولا حساب.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/terminal/" style="--i:1">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/terminal.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس ترمينال لينكس</h2>
-      <p class="pkg">com.nibras.terminal</p>
-    </div>
+  <img class="app-icon" src="../icons/terminal.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس ترمينال لينكس</h2>
+    <p class="pkg" dir="ltr">com.nibras.terminal</p>
+    <p class="tagline">طرفيّة لينكس لأندرويد. محلية افتراضيًا؛ وأنت من يختار أي أداة عبر الإنترنت.</p>
   </div>
-  <p>طرفيّة لينكس لأندرويد. محلية افتراضيًا؛ وأنت من يختار أي أداة عبر الإنترنت.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/pdf/" style="--i:2">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/pdf.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس PDF</h2>
-      <p class="pkg">com.nibras.pdf</p>
-    </div>
+  <img class="app-icon" src="../icons/pdf.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس PDF</h2>
+    <p class="pkg" dir="ltr">com.nibras.pdf</p>
+    <p class="tagline">محرّر PDF مع دخول اختياري واشتراكات.</p>
   </div>
-  <p>محرّر PDF مع دخول اختياري واشتراكات.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/scan/" style="--i:3">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/scan.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس سكان</h2>
-      <p class="pkg">com.nibras.scan</p>
-    </div>
+  <img class="app-icon" src="../icons/scan.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس سكان</h2>
+    <p class="pkg" dir="ltr">com.nibras.scan</p>
+    <p class="tagline">ماسح مستندات. تُعالج الصفحات وتُحفظ على جهازك.</p>
   </div>
-  <p>ماسح مستندات. تُعالج الصفحات وتُحفظ على جهازك.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/code-lab/" style="--i:4">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/code-lab.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس كود لاب</h2>
-      <p class="pkg">com.nibras.codelab</p>
-    </div>
+  <img class="app-icon" src="../icons/code-lab.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس كود لاب</h2>
+    <p class="pkg" dir="ltr">com.nibras.codelab</p>
+    <p class="tagline">تعلّم الشيفرة وشغّلها على هاتفك. الذكاء الاصطناعي الاختياري يستخدم مفتاحًا تقدّمه أنت.</p>
   </div>
-  <p>تعلّم الشيفرة وشغّلها على هاتفك. الذكاء الاصطناعي الاختياري يستخدم مفتاحًا تقدّمه أنت.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/tercume/" style="--i:5">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/tercume.png" alt="" width="64" height="64">
-    <div>
-      <h2>ترجمة القرآن</h2>
-      <p class="pkg">com.nibras.tercume</p>
-    </div>
+  <img class="app-icon" src="../icons/tercume.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>ترجمة القرآن</h2>
+    <p class="pkg" dir="ltr">com.nibras.tercume</p>
+    <p class="tagline">تطبيق لترجمة القرآن من نبراس كود.</p>
   </div>
-  <p>تطبيق لترجمة القرآن من نبراس كود.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/qr/" style="--i:6">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/qr.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس QR</h2>
-      <p class="pkg">com.nibras.qr</p>
-    </div>
+  <img class="app-icon" src="../icons/qr.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس QR</h2>
+    <p class="pkg" dir="ltr">com.nibras.qr</p>
+    <p class="tagline">أنشئ رموز QR والباركود وصمّمها وامسحها على جهازك، مع مزامنة Pro اختيارية.</p>
   </div>
-  <p>أنشئ رموز QR والباركود وصمّمها وامسحها على جهازك، مع مزامنة Pro اختيارية.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/mushafuk/" style="--i:7">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/mushafuk.png" alt="" width="64" height="64">
-    <div>
-      <h2>مصحفك — القرآن</h2>
-      <p class="pkg">com.nibras.mushafuk</p>
-    </div>
+  <img class="app-icon" src="../icons/mushafuk.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>مصحفك — القرآن</h2>
+    <p class="pkg" dir="ltr">com.nibras.mushafuk</p>
+    <p class="tagline">قارئ قرآن مع التحقق الاختياري من التلاوة على الجهاز.</p>
   </div>
-  <p>قارئ قرآن مع التحقق الاختياري من التلاوة على الجهاز.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/arbaun/" style="--i:8">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/arbaun.png" alt="" width="64" height="64">
-    <div>
-      <h2>الأربعون النووية</h2>
-      <p class="pkg">com.nibras.arbaun</p>
-    </div>
+  <img class="app-icon" src="../icons/arbaun.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>الأربعون النووية</h2>
+    <p class="pkg" dir="ltr">com.nibras.arbaun</p>
+    <p class="tagline">الأربعون النووية مع زيادات ابن رجب.</p>
   </div>
-  <p>الأربعون النووية مع زيادات ابن رجب.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/tasheeh/" style="--i:9">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/tasheeh.png" alt="" width="64" height="64">
-    <div>
-      <h2>تصحيح</h2>
-      <p class="pkg">online.mushafuk.quran</p>
-    </div>
+  <img class="app-icon" src="../icons/tasheeh.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>تصحيح</h2>
+    <p class="pkg" dir="ltr">online.mushafuk.quran</p>
+    <p class="tagline">تدريب على التلاوة بتعرّف كلام يعمل على جهازك.</p>
   </div>
-  <p>تدريب على التلاوة بتعرّف كلام يعمل على جهازك.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/note/" style="--i:10">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/note.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس نوت</h2>
-      <p class="pkg">com.nibras.note</p>
-    </div>
+  <img class="app-icon" src="../icons/note.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس نوت</h2>
+    <p class="pkg" dir="ltr">com.nibras.note</p>
+    <p class="tagline">دفتر على هاتفك. كل ما تكتبه يبقى على الجهاز.</p>
   </div>
-  <p>دفتر على هاتفك. كل ما تكتبه يبقى على الجهاز.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/pdf-reader/" style="--i:11">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/pdf-reader.png" alt="" width="64" height="64">
-    <div>
-      <h2>قارئ ومحرّر PDF — نبراس</h2>
-      <p class="pkg">com.nibrascode.pdf</p>
-    </div>
+  <img class="app-icon" src="../icons/pdf-reader.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>قارئ ومحرّر PDF — نبراس</h2>
+    <p class="pkg" dir="ltr">com.nibrascode.pdf</p>
+    <p class="tagline">اقرأ ملفات PDF وعلّق عليها. التعرّف الاختياري على النص يعمل على جهازك.</p>
   </div>
-  <p>اقرأ ملفات PDF وعلّق عليها. التعرّف الاختياري على النص يعمل على جهازك.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/plans/" style="--i:12">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/plans.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس بلانس (جدول)</h2>
-      <p class="pkg">com.nibras.plans</p>
-    </div>
+  <img class="app-icon" src="../icons/plans.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس بلانس (جدول)</h2>
+    <p class="pkg" dir="ltr">com.nibras.plans</p>
+    <p class="tagline">مخطط وجدول محلي. تبقى خططك على الجهاز.</p>
   </div>
-  <p>مخطط وجدول محلي. تبقى خططك على الجهاز.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/mind/" style="--i:13">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/mind.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس مايند</h2>
-      <p class="pkg">com.nibras.mind</p>
-    </div>
+  <img class="app-icon" src="../icons/mind.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس مايند</h2>
+    <p class="pkg" dir="ltr">com.nibras.mind</p>
+    <p class="tagline">مخططات وخرائط ذهنية تُحفظ على جهازك فقط.</p>
   </div>
-  <p>مخططات وخرائط ذهنية تُحفظ على جهازك فقط.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/arabic/" style="--i:14">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/arabic.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس العربية</h2>
-      <p class="pkg">com.nibrasarabic.app</p>
-    </div>
+  <img class="app-icon" src="../icons/arabic.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس العربية</h2>
+    <p class="pkg" dir="ltr">com.nibrasarabic.app</p>
+    <p class="tagline">تعلّم العربية على جهازك، مع مساعد ذكاء اصطناعي اختياري.</p>
   </div>
-  <p>تعلّم العربية على جهازك، مع مساعد ذكاء اصطناعي اختياري.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/fatawa/" style="--i:15">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/fatawa.png" alt="" width="64" height="64">
-    <div>
-      <h2>مجموع الفتاوى</h2>
-      <p class="pkg">com.nibrascode.fatawa</p>
-    </div>
+  <img class="app-icon" src="../icons/fatawa.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>مجموع الفتاوى</h2>
+    <p class="pkg" dir="ltr">com.nibrascode.fatawa</p>
+    <p class="tagline">مكتبة مجموع الفتاوى تعمل بالكامل دون اتصال.</p>
   </div>
-  <p>مكتبة مجموع الفتاوى تعمل بالكامل دون اتصال.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/docs/" style="--i:16">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/docs.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس دوكس</h2>
-      <p class="pkg">com.nibras.docs</p>
-    </div>
+  <img class="app-icon" src="../icons/docs.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس دوكس</h2>
+    <p class="pkg" dir="ltr">com.nibras.docs</p>
+    <p class="tagline">محرّر مستندات يعمل أولًا دون اتصال، مع مزامنة سحابية واشتراكات اختيارية.</p>
   </div>
-  <p>محرّر مستندات يعمل أولًا دون اتصال، مع مزامنة سحابية واشتراكات اختيارية.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/media-converter/" style="--i:17">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/media-converter.png" alt="" width="64" height="64">
-    <div>
-      <h2>نبراس ميديا كونفرتر</h2>
-      <p class="pkg">com.nibrascode.mediaconverter</p>
-    </div>
+  <img class="app-icon" src="../icons/media-converter.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>نبراس ميديا كونفرتر</h2>
+    <p class="pkg" dir="ltr">com.nibrascode.mediaconverter</p>
+    <p class="tagline">حوّل الفيديو والصور واضغطها على جهازك، دون إنترنت.</p>
   </div>
-  <p>حوّل الفيديو والصور واضغطها على جهازك، دون إنترنت.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a><a class="card" href="../ar/ziruv/" style="--i:18">
-  <div class="card-top">
-    <img class="app-icon" src="../icons/ziruv.png" alt="" width="64" height="64">
-    <div>
-      <h2>زيروف</h2>
-      <p class="pkg">com.nibras.ziruv</p>
-    </div>
+  <img class="app-icon" src="../icons/ziruv.png" alt="" width="48" height="48">
+  <div class="card-body">
+    <h2>زيروف</h2>
+    <p class="pkg" dir="ltr">com.nibras.ziruv</p>
+    <p class="tagline">مساعد ذكاء اصطناعي. يمكن استخدامه بلا حساب؛ تُستخدم الرسائل التي ترسلها لإعداد جواب.</p>
   </div>
-  <p>مساعد ذكاء اصطناعي. يمكن استخدامه بلا حساب؛ تُستخدم الرسائل التي ترسلها لإعداد جواب.</p>
-  <span class="more">اقرأ السياسة →</span>
+  <span class="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg><span class="sr-only">اقرأ السياسة</span></span>
 </a>
     </div>
   </section>

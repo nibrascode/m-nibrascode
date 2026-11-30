@@ -10,9 +10,21 @@
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://m.nibrascode.com/tr/terminal/">
   <link rel="alternate" hreflang="en" href="https://m.nibrascode.com/terminal/">
-  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/terminal/">
   <link rel="alternate" hreflang="ar" href="https://m.nibrascode.com/ar/terminal/">
+  <link rel="alternate" hreflang="az" href="https://m.nibrascode.com/az/terminal/">
   <link rel="alternate" hreflang="tr" href="https://m.nibrascode.com/tr/terminal/">
+  <link rel="alternate" hreflang="ru" href="https://m.nibrascode.com/ru/terminal/">
+  <link rel="alternate" hreflang="fr" href="https://m.nibrascode.com/fr/terminal/">
+  <link rel="alternate" hreflang="de" href="https://m.nibrascode.com/de/terminal/">
+  <link rel="alternate" hreflang="es" href="https://m.nibrascode.com/es/terminal/">
+  <link rel="alternate" hreflang="pt" href="https://m.nibrascode.com/pt/terminal/">
+  <link rel="alternate" hreflang="id" href="https://m.nibrascode.com/id/terminal/">
+  <link rel="alternate" hreflang="ur" href="https://m.nibrascode.com/ur/terminal/">
+  <link rel="alternate" hreflang="fa" href="https://m.nibrascode.com/fa/terminal/">
+  <link rel="alternate" hreflang="hi" href="https://m.nibrascode.com/hi/terminal/">
+  <link rel="alternate" hreflang="zh" href="https://m.nibrascode.com/zh/terminal/">
+  <link rel="alternate" hreflang="ja" href="https://m.nibrascode.com/ja/terminal/">
+  <link rel="alternate" hreflang="ko" href="https://m.nibrascode.com/ko/terminal/">
   <link rel="alternate" hreflang="x-default" href="https://m.nibrascode.com/terminal/">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
@@ -31,7 +43,15 @@
       </span>
     </a>
     <div class="header-tools">
-      <nav class="lang-switch" aria-label="Language"><a href="../../terminal/" hreflang="en" lang="en" aria-current="false">English</a><a href="../../az/terminal/" hreflang="az" lang="az" aria-current="false">Azərbaycan</a><a href="../../ar/terminal/" hreflang="ar" lang="ar" aria-current="false">العربية</a><a href="../../tr/terminal/" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></nav>
+      <details class="lang-drop">
+        <summary class="lang-summary" aria-label="Dil">
+          <span class="lang-current" lang="tr">Türkçe</span>
+          <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="lang-menu" role="listbox" aria-label="Dil">
+          <a href="../../terminal/" hreflang="en" lang="en" role="option" aria-selected="false" aria-current="false">English</a><a href="../../ar/terminal/" hreflang="ar" lang="ar" role="option" aria-selected="false" aria-current="false">العربية</a><a href="../../az/terminal/" hreflang="az" lang="az" role="option" aria-selected="false" aria-current="false">Azərbaycan</a><a href="../../tr/terminal/" hreflang="tr" lang="tr" role="option" aria-selected="true" aria-current="true">Türkçe</a><a href="../../ru/terminal/" hreflang="ru" lang="ru" role="option" aria-selected="false" aria-current="false">Русский</a><a href="../../fr/terminal/" hreflang="fr" lang="fr" role="option" aria-selected="false" aria-current="false">Français</a><a href="../../de/terminal/" hreflang="de" lang="de" role="option" aria-selected="false" aria-current="false">Deutsch</a><a href="../../es/terminal/" hreflang="es" lang="es" role="option" aria-selected="false" aria-current="false">Español</a><a href="../../pt/terminal/" hreflang="pt" lang="pt" role="option" aria-selected="false" aria-current="false">Português</a><a href="../../id/terminal/" hreflang="id" lang="id" role="option" aria-selected="false" aria-current="false">Indonesia</a><a href="../../ur/terminal/" hreflang="ur" lang="ur" role="option" aria-selected="false" aria-current="false">اردو</a><a href="../../fa/terminal/" hreflang="fa" lang="fa" role="option" aria-selected="false" aria-current="false">فارسی</a><a href="../../hi/terminal/" hreflang="hi" lang="hi" role="option" aria-selected="false" aria-current="false">हिन्दी</a><a href="../../zh/terminal/" hreflang="zh" lang="zh" role="option" aria-selected="false" aria-current="false">中文</a><a href="../../ja/terminal/" hreflang="ja" lang="ja" role="option" aria-selected="false" aria-current="false">日本語</a><a href="../../ko/terminal/" hreflang="ko" lang="ko" role="option" aria-selected="false" aria-current="false">한국어</a>
+        </div>
+      </details>
       <button type="button" class="theme-btn" id="theme-toggle" data-label-light="Açık tema" data-label-dark="Koyu tema" aria-label="Koyu tema">
         <span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.5V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.5M19.5 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg></span>
         <span class="moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17.5 13.2A6.8 6.8 0 1 1 10.8 6.5 5.3 5.3 0 0 0 17.5 13.2z"/></svg></span>
@@ -42,13 +62,13 @@
 <main>
   <section class="app-hero">
     <div class="wrap-narrow">
-      <a class="back" href="../../tr/">← Tüm uygulamalar</a>
+      <a class="back" href="../../tr/"><span class="back-chevron" aria-hidden="true"></span> Tüm uygulamalar</a>
       <div class="app-head">
         <img class="app-icon" src="../../icons/terminal.png" alt="" width="88" height="88">
         <div>
           <h1 class="display">Nibras Terminal Linux</h1>
           <p class="tagline">Android için bir Linux terminali. Varsayılan olarak yereldir; çevrimiçi araçları siz seçersiniz.</p>
-          <p class="pkg-line">Paket adı: com.nibras.terminal</p>
+          <p class="pkg-line">Paket adı: <span dir="ltr">com.nibras.terminal</span></p>
           <div class="links"><a class="pill" href="https://github.com/nibrascode/nibras-terminal" rel="noopener noreferrer">GitHub’da kaynak</a></div>
         </div>
       </div>
@@ -58,16 +78,63 @@
     <div class="wrap-narrow">
       <article class="policy-card">
         <p class="updated">Son güncelleme: Kasım 2026</p>
-        <h2>Özet</h2>
-<p>Nibras Terminal telefonunuzda bir Linux ortamı çalıştırır. Hesap, reklam ve analitik SDK’sı yoktur. Dosyalar, oturumlar, kurulu paketler ve düzenleyici ayarları cihazınızda kalır. Geliştirici terminal verilerinizi saklayan bir sunucu işletmez.</p><h2>Ağ</h2>
-<p>İnternet izni, Linux dağıtımlarını ve paketlerini resmi yansımalardan indirmek ve sizin başlattığınız SSH, git ve indirmeler için kullanılır. Bu sunucular, her indirmede olduğu gibi IP adresinizi görür.</p><h2>İsteğe bağlı çevrimiçi özellikler</h2>
-<p>Namaz vakitlerini kullanırsanız seçtiğiniz şehir api.aladhan.com adresine gönderilir. Kur’an metni api.alquran.cloud üzerinden yüklenir. Başka bir bilginiz gönderilmez. Bu özellikleri kullanmazsanız bu istekler yapılmaz.</p><h2>İzinler</h2>
-<p>Kamera, mikrofon, konum, kişiler, arama ve bildirim gibi erişimler yalnızca bunları gerektiren bir komutu çalıştırdığınızda istenir, uygulama açılır açılmaz değil. Sonuç yalnızca terminalinizde görünür ve sizin komutunuz göndermedikçe bir yere iletilmez. Namaz hatırlatıcıları ve widget’lar bildirim izni isteyebilir.</p><h2>Mağaza sürümü ve GitHub derlemesi</h2>
-<p>Mağaza sürümünde SMS okuma/gönderme, arama kaydı, tüm dosyalara erişim, tek dokunuşla APK kurulumu, bildirim okuma hizmeti, yüzen pencere ve Kali/NetHunter ortamı yoktur. Tam özellikli derleme GitHub’dadır ve bu isteğe bağlı araçlar için ek izinler isteyebilir. Uygulama Alpine, Debian, Ubuntu, Arch veya Fedora projeleriyle bağlı değildir.</p><h2>Bilgisayardan kullanım, çökmeler ve silme</h2>
-<p>Dahili uzak terminal yalnızca yerel Wi-Fi’de, tek kullanımlık bir bağlantıyla çalışır ve kendiliğinden durur. Trafik geliştiricinin sunucularından geçmez. Uygulama çökerse crash.txt yalnızca cihazınızda saklanır ve siz göndermedikçe paylaşılmaz. Uygulamayı kaldırarak veya Android ayarlarından depolamayı temizleyerek tüm veriyi silebilirsiniz. Sunucuda bir şey tutmadığımız için uzaktan silinecek bir şey yoktur.</p><h2>Çocuklar</h2>
-<p>Uygulama çocuklar dahil kimseden kişisel bilgi toplamaz. 13 yaşından küçük çocuklara yönelik değildir.</p><h2>Değişiklikler</h2>
-<p>Bu politika değişirse, bu sayfadaki tarihi güncelleyip yeni metni burada yayımlarız.</p><h2>İletişim</h2>
-<p>Bu politikayla ilgili sorular: nibrascode@gmail.com. Geliştirici: NibrasCode (Mahir Aliyev).</p>
+        <div class="accordion">
+        <details class="acc">
+        <summary>
+          <span class="acc-title">Özet</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Nibras Terminal telefonunuzda bir Linux ortamı çalıştırır. Hesap, reklam ve analitik SDK’sı yoktur. Dosyalar, oturumlar, kurulu paketler ve düzenleyici ayarları cihazınızda kalır. Geliştirici terminal verilerinizi saklayan bir sunucu işletmez.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Ağ</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>İnternet izni, Linux dağıtımlarını ve paketlerini resmi yansımalardan indirmek ve sizin başlattığınız SSH, git ve indirmeler için kullanılır. Bu sunucular, her indirmede olduğu gibi IP adresinizi görür.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">İsteğe bağlı çevrimiçi özellikler</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Namaz vakitlerini kullanırsanız seçtiğiniz şehir api.aladhan.com adresine gönderilir. Kur’an metni api.alquran.cloud üzerinden yüklenir. Başka bir bilginiz gönderilmez. Bu özellikleri kullanmazsanız bu istekler yapılmaz.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">İzinler</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Kamera, mikrofon, konum, kişiler, arama ve bildirim gibi erişimler yalnızca bunları gerektiren bir komutu çalıştırdığınızda istenir, uygulama açılır açılmaz değil. Sonuç yalnızca terminalinizde görünür ve sizin komutunuz göndermedikçe bir yere iletilmez. Namaz hatırlatıcıları ve widget’lar bildirim izni isteyebilir.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Mağaza sürümü ve GitHub derlemesi</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Mağaza sürümünde SMS okuma/gönderme, arama kaydı, tüm dosyalara erişim, tek dokunuşla APK kurulumu, bildirim okuma hizmeti, yüzen pencere ve Kali/NetHunter ortamı yoktur. Tam özellikli derleme GitHub’dadır ve bu isteğe bağlı araçlar için ek izinler isteyebilir. Uygulama Alpine, Debian, Ubuntu, Arch veya Fedora projeleriyle bağlı değildir.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Bilgisayardan kullanım, çökmeler ve silme</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Dahili uzak terminal yalnızca yerel Wi-Fi’de, tek kullanımlık bir bağlantıyla çalışır ve kendiliğinden durur. Trafik geliştiricinin sunucularından geçmez. Uygulama çökerse crash.txt yalnızca cihazınızda saklanır ve siz göndermedikçe paylaşılmaz. Uygulamayı kaldırarak veya Android ayarlarından depolamayı temizleyerek tüm veriyi silebilirsiniz. Sunucuda bir şey tutmadığımız için uzaktan silinecek bir şey yoktur.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Çocuklar</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Uygulama çocuklar dahil kimseden kişisel bilgi toplamaz. 13 yaşından küçük çocuklara yönelik değildir.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">Değişiklikler</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Bu politika değişirse, bu sayfadaki tarihi güncelleyip yeni metni burada yayımlarız.</p></div></div>
+      </details><details class="acc">
+        <summary>
+          <span class="acc-title">İletişim</span>
+          <span class="acc-icon" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-panel"><div class="acc-inner"><p>Bu politikayla ilgili sorular: nibrascode@gmail.com. Geliştirici: NibrasCode (Mahir Aliyev).</p></div></div>
+      </details>
+        </div>
       </article>
     </div>
   </section>
