@@ -64,6 +64,7 @@ NAMES = {
     "Nibras Media Converter": L(ru="Nibras Media Converter", fr="Nibras Media Converter", de="Nibras Media Converter", es="Nibras Media Converter", pt="Nibras Media Converter", id="Nibras Media Converter", ur="نبراس میڈیا کنورٹر", fa="نبراس تبدیل‌گر رسانه", hi="Nibras Media Converter", zh="Nibras Media Converter", ja="Nibras Media Converter", ko="Nibras Media Converter"),
     "Ziruv": L(ru="Ziruv", fr="Ziruv", de="Ziruv", es="Ziruv", pt="Ziruv", id="Ziruv", ur="زیروف", fa="زیروف", hi="Ziruv", zh="Ziruv", ja="Ziruv", ko="Ziruv"),
     "Nibras Formulas & Calculator": L(ru="Nibras Формулы и Калькулятор", fr="Nibras Formules Calculatrice", de="Nibras Formeln & Rechner", es="Nibras Fórmulas y Calculadora", pt="Nibras Fórmulas e Calculadora", id="Nibras Rumus & Kalkulator", ur="Nibras فارمولے اور کیلکولیٹر", fa="Nibras فرمول‌ها و ماشین‌حساب", hi="Nibras Formulas & Calculator", zh="Nibras 公式与计算器", ja="Nibras 公式＆電卓", ko="Nibras 공식 & 계산기"),
+    "WakeProof": L(ru="WakeProof", fr="WakeProof", de="WakeProof", es="WakeProof", pt="WakeProof", id="WakeProof", ur="WakeProof", fa="WakeProof", hi="WakeProof", zh="WakeProof", ja="WakeProof", ko="WakeProof"),
 }
 
 TAGLINES = {
@@ -346,6 +347,20 @@ TAGLINES = {
         zh="在设备上离线使用的计算器、数学求解器和物理公式。",
         ja="端末でオフラインのまま使える電卓、数学ソルバー、物理公式。",
         ko="기기에서 오프라인으로 작동하는 계산기, 수학 풀이 도구, 물리 공식.",
+    ),
+    "An alarm you stop by finishing a real task. Everything stays on your device.": L(
+        ru="Будильник, который выключается только после настоящего задания. Всё остаётся на устройстве.",
+        fr="Un réveil qui s’arrête quand vous accomplissez une vraie tâche. Tout reste sur votre appareil.",
+        de="Ein Wecker, den Sie nur mit einer echten Aufgabe stoppen. Alles bleibt auf Ihrem Gerät.",
+        es="Un despertador que se detiene al completar una tarea real. Todo se queda en su dispositivo.",
+        pt="Um despertador que para quando você conclui uma tarefa real. Tudo fica no seu dispositivo.",
+        id="Alarm yang berhenti setelah Anda menyelesaikan tugas nyata. Semuanya tetap di perangkat Anda.",
+        ur="ایسا الارم جو حقیقی کام مکمل کرنے پر ہی بند ہوتا ہے۔ سب کچھ آپ کے آلے پر رہتا ہے۔",
+        fa="زنگی که با انجام یک کار واقعی قطع می‌شود. همه چیز روی دستگاه شما می‌ماند.",
+        hi="ऐसा अलार्म जो असली काम पूरा करने पर ही बंद होता है। सब कुछ आपके डिवाइस पर रहता है।",
+        zh="完成真实任务才能关闭的闹钟。所有数据都留在您的设备上。",
+        ja="本当のタスクを終えると止まる目覚まし。データはすべて端末内に残ります。",
+        ko="실제 과제를 끝내야 꺼지는 알람. 모든 데이터는 기기에 남습니다.",
     ),
 }
 
