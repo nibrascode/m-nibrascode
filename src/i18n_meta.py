@@ -65,6 +65,7 @@ NAMES = {
     "Ziruv": L(ru="Ziruv", fr="Ziruv", de="Ziruv", es="Ziruv", pt="Ziruv", id="Ziruv", ur="زیروف", fa="زیروف", hi="Ziruv", zh="Ziruv", ja="Ziruv", ko="Ziruv"),
     "Nibras Formulas & Calculator": L(ru="Nibras Формулы и Калькулятор", fr="Nibras Formules Calculatrice", de="Nibras Formeln & Rechner", es="Nibras Fórmulas y Calculadora", pt="Nibras Fórmulas e Calculadora", id="Nibras Rumus & Kalkulator", ur="Nibras فارمولے اور کیلکولیٹر", fa="Nibras فرمول‌ها و ماشین‌حساب", hi="Nibras Formulas & Calculator", zh="Nibras 公式与计算器", ja="Nibras 公式＆電卓", ko="Nibras 공식 & 계산기"),
     "WakeProof": L(ru="WakeProof", fr="WakeProof", de="WakeProof", es="WakeProof", pt="WakeProof", id="WakeProof", ur="WakeProof", fa="WakeProof", hi="WakeProof", zh="WakeProof", ja="WakeProof", ko="WakeProof"),
+    "MyCar Garage": L(ru="MyCar Garage", fr="MyCar Garage", de="MyCar Garage", es="MyCar Garage", pt="MyCar Garage", id="MyCar Garage", ur="MyCar Garage", fa="MyCar Garage", hi="MyCar Garage", zh="MyCar Garage", ja="MyCar Garage", ko="MyCar Garage"),
 }
 
 TAGLINES = {
@@ -361,6 +362,20 @@ TAGLINES = {
         zh="完成真实任务才能关闭的闹钟。所有数据都留在您的设备上。",
         ja="本当のタスクを終えると止まる目覚まし。データはすべて端末内に残ります。",
         ko="실제 과제를 끝내야 꺼지는 알람. 모든 데이터는 기기에 남습니다.",
+    ),
+    "Local-first car care: garage, maintenance, fuel, documents and diagnostics, with optional cloud sync and AI.": L(
+        ru="Уход за автомобилем прежде всего на устройстве: гараж, обслуживание, топливо, документы и диагностика, с необязательной облачной синхронизацией и ИИ.",
+        fr="Entretien automobile d’abord sur l’appareil : garage, entretien, carburant, documents et diagnostic, avec synchronisation cloud et IA facultatives.",
+        de="Fahrzeugpflege vorrangig auf dem Gerät: Garage, Wartung, Kraftstoff, Dokumente und Diagnose, mit optionaler Cloud-Synchronisierung und KI.",
+        es="Cuidado del coche primero en el dispositivo: garaje, mantenimiento, combustible, documentos y diagnóstico, con sincronización en la nube e IA opcionales.",
+        pt="Cuidados com o carro primeiro no dispositivo: garagem, manutenção, combustível, documentos e diagnóstico, com sincronização na nuvem e IA opcionais.",
+        id="Perawatan mobil yang terutama di perangkat: garasi, servis, bahan bakar, dokumen, dan diagnostik, dengan sinkronisasi cloud dan AI opsional.",
+        ur="بنیادی طور پر آلے پر گاڑی کی دیکھ بھال: گیراج، دیکھ بھال، ایندھن، دستاویزات اور تشخیص، اختیاری کلاؤڈ سنک اور AI کے ساتھ۔",
+        fa="نگهداری خودرو در درجه اول روی دستگاه: گاراژ، سرویس، سوخت، مدارک و عیب‌یابی، با همگام‌سازی ابری و هوش مصنوعی اختیاری.",
+        hi="मुख्य रूप से डिवाइस पर कार देखभाल: गैराज, रखरखाव, ईंधन, दस्तावेज़ और निदान, वैकल्पिक क्लाउड सिंक और AI के साथ।",
+        zh="以设备本地运行为主的汽车养护：车库、保养、燃油、文档和诊断，可选云同步和 AI。",
+        ja="主に端末内で動作するカーケア：ガレージ、メンテナンス、燃料、書類、診断。クラウド同期と AI は任意です。",
+        ko="주로 기기에서 작동하는 차량 관리: 차고, 정비, 연료, 서류, 진단. 클라우드 동기화와 AI는 선택 사항입니다.",
     ),
 }
 
