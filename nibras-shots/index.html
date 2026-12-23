@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nibras Shots 隐私政策 / Privacy Policy</title>
+<style>
+body { font-family: sans-serif; max-width: 860px; margin: 0 auto; padding: 16px; line-height: 1.6; color: #111; background: #fff; }
+section { border-top: 1px solid #ccc; margin-top: 32px; padding-top: 16px; }
+h2 { margin-bottom: 8px; }
+h3 { margin-top: 20px; }
+</style>
+</head>
+<body>
+<p><a href="#zh">简体中文</a> · <a href="#en">English</a> · <a href="#az">Azərbaycan dili</a> · <a href="#tr">Türkçe</a> · <a href="#ru">Русский</a> · <a href="#ar">العربية</a> · <a href="#es">Español</a> · <a href="#fr">Français</a></p>
+<section id="zh" lang="zh-Hans">
+<h2>Nibras Shots 隐私政策</h2>
+<p>开发者：Nibras Code</p>
+<p>生效日期：2026年12月23日</p>
+<p>政策版本：1</p>
+<h3>1. 概述</h3>
+<p>Nibras Shots 是一款私密的离线截图整理工具。它会找到手机中的截图，在设备本地读取截图中的文字，并让您搜索、分类和保护这些截图。Nibras Shots 没有联网权限，因此无法将任何内容发送到任何地方。开发者不会收集、接收、出售或共享您的数据。本应用没有账户、广告、分析或跟踪工具。</p>
+<h3>2. 您的同意</h3>
+<p>首次打开 Nibras Shots 时，以及本政策每次变更时，都会请您同意本政策。在您点击“同意”之前，Nibras Shots 不会请求任何权限，不会读取您的照片或截图，不会启动后台扫描或文字识别，也不会监测新截图。如果您点击“不同意”，应用将关闭，并在您下次打开时再次询问。您可以随时在“设置 &gt; 隐私”中撤回同意。撤回后，所有扫描和后台工作都会停止，并再次显示同意界面。</p>
+<h3>3. 权限及其用途</h3>
+<p>Nibras Shots 仅在您同意本政策后才会请求权限。</p>
+<ul>
+<li>照片和图片（Android 13 及以上为 READ_MEDIA_IMAGES，Android 14 及以上为 READ_MEDIA_VISUAL_USER_SELECTED，Android 12 及以下为 READ_EXTERNAL_STORAGE）：用于找到手机中保存的截图并读取它们，以便为其中的文字建立索引。在 Android 14 及以上版本中，您可以只允许访问选定的照片。Nibras Shots 只处理您允许的照片；您也可以通过系统照片或文件选择器自行添加图片。</li>
+<li>指纹和面部解锁（USE_BIOMETRIC，旧版 Android 上还有 USE_FINGERPRINT）：仅在您开启应用锁时使用，用于通过指纹或面部解锁 Nibras Shots。生物识别验证由 Android 完成；Nibras Shots 不会看到或存储您的指纹或面部数据。</li>
+<li>开机后启动（RECEIVE_BOOT_COMPLETED）：用于在手机重启后恢复对新截图的自动后台检查，仅在开启自动扫描且您已同意本政策时进行。</li>
+<li>由 Android 后台任务库添加的权限（WAKE_LOCK、FOREGROUND_SERVICE、ACCESS_NETWORK_STATE）：供 Android 的 WorkManager 安排后台扫描。ACCESS_NETWORK_STATE 仅允许该库为安排任务而检查网络状态；Nibras Shots 本身没有联网权限。</li>
+</ul>
+<p>Nibras Shots 不使用相机、麦克风、位置、通讯录、电话或短信。</p>
+<h3>4. 设备本地文字识别</h3>
+<p>Nibras Shots 使用内置在应用中的 Google ML Kit 文字识别库读取截图中的文字。模型包含在应用内，因此不会下载任何内容。识别完全在您的手机上运行，不需要 Google Play 服务。目前它可以识别拉丁字母文字（例如英语、阿塞拜疆语、土耳其语、西班牙语和法语）；尚不能识别截图中的阿拉伯文或西里尔文字。ML Kit 包含遥测代码，但由于 Nibras Shots 没有联网权限，它无法发送任何内容。</p>
+<h3>5. 设备上存储的内容</h3>
+<p>所有数据都保存在您手机上 Nibras Shots 自己的存储空间中：</p>
+<ul>
+<li>截图索引：文件名、文件夹、日期、大小，以及用于查找重复项的图像指纹；</li>
+<li>每张截图中识别出的文字，以及其中找到的日期、价格、电话号码、电子邮件地址、链接和预订编号等信息；</li>
+<li>分类、您对分类的修改、文件夹、备注和收藏；</li>
+<li>您的搜索历史和搜索建议；</li>
+<li>您的设置，包括语言、主题、应用锁设置以及 PIN 码的受保护（哈希）形式；</li>
+<li>您的同意选择；</li>
+<li>您通过选择器自行导入的图片副本，以及应用缓存中的临时备份文件。</li>
+</ul>
+<p>截图文件本身仍保存在手机原来保存的位置，只有通过选择器导入的图片会被复制到应用中。</p>
+<h3>6. 备份</h3>
+<p>您可以导出备份文件，之后再恢复。备份是由您自己保存或分享的文件；Nibras Shots 不会将其上传到任何地方。备份文件未加密，其中包含识别出的文字以及您的文件夹、备注和搜索历史，请妥善保管。Nibras Shots 已关闭 Android 的自动云备份和设备间数据传输。</p>
+<h3>7. 不联网</h3>
+<p>Nibras Shots 没有联网权限。应用本身及其包含的库都无法连接互联网。</p>
+<h3>8. 不与第三方共享</h3>
+<p>Nibras Shots 不会与开发者或任何第三方共享您的数据。您自己发起的操作，例如分享截图或备份、打开链接、拨打电话号码或将日期添加到日历，会交给您选择的应用处理，并适用该应用自己的隐私政策。</p>
+<h3>9. 删除您的数据</h3>
+<ul>
+<li>在查看界面中将单张截图从 Nibras Shots 索引中删除；您也可以选择从手机中删除该文件。</li>
+<li>“设置 &gt; 清除本地索引”会删除索引、识别出的文字、文件夹、备注、搜索历史、分类修改、导入的副本以及缓存中的备份文件。</li>
+<li>卸载 Nibras Shots，或在“Android 设置 &gt; 应用 &gt; Nibras Shots &gt; 存储 &gt; 清除数据”中操作，会删除应用存储的所有数据。</li>
+<li>您保存在其他位置的备份文件需要由您自行删除。</li>
+</ul>
+<p>由于开发者不持有任何数据，任何服务器上都没有需要删除的内容。</p>
+<h3>10. 儿童</h3>
+<p>Nibras Shots 不会收集任何人的个人信息，包括儿童，也不面向 13 岁以下的儿童。允许儿童使用手机的父母或监护人可以在同意前阅读本政策。</p>
+<h3>11. 本政策的变更</h3>
+<p>如果本政策发生变更，生效日期和政策版本将会更新，Nibras Shots 会请您重新阅读并同意。</p>
+<h3>12. 您的隐私权利</h3>
+<p>Nibras Shots 保存的所有数据仅存储在您的设备上，因此您无需向任何人申请，即可在应用内自行行使以下权利：</p>
+<ul>
+<li>访问和复制：在应用中打开任意截图，即可查看其详情和识别出的文字，复制该文字，或导出包含索引、识别出的文字、文件夹、备注和搜索历史的备份文件（设置）。</li>
+<li>更正：在应用中更改截图的分类，编辑文件夹名称和文件夹备注。</li>
+<li>删除：从索引或手机中删除单张截图，在“设置”中清除所有已建立索引的数据，或卸载应用（见第 9 节）。</li>
+<li>撤回同意：“设置 &gt; 隐私”（见第 2 节）。</li>
+</ul>
+<p>开发者不持有您的任何数据，也无法查看这些数据。如果您有隐私方面的问题或投诉，请发送电子邮件至 nibrascode@gmail.com。您最迟将在 15 个工作日内收到回复。</p>
+<h3>13. 联系方式</h3>
+<p>开发者：Nibras Code</p>
+<p>电子邮件：nibrascode@gmail.com</p>
+</section>
+<section id="en" lang="en">
+<h2>Nibras Shots Privacy Policy</h2>
+<p>Developer: Nibras Code</p>
+<p>Effective date: 23 December 2026</p>
+<p>Policy version: 1</p>
+<h3>1. Summary</h3>
+<p>Nibras Shots is a private, offline screenshot organizer. It finds the screenshots on your phone, reads the text inside them on the device itself, and lets you search, sort and protect them. Nibras Shots has no internet permission, so it cannot send anything anywhere. The developer does not collect, receive, sell or share your data. There are no accounts, ads, analytics or tracking tools.</p>
+<h3>2. Your consent</h3>
+<p>When you first open Nibras Shots, and again whenever this policy changes, you are asked to agree to this policy. Until you tap &quot;Agree&quot;, Nibras Shots does not ask for any permission, does not read your photos or screenshots, does not start background scanning or text recognition, and does not watch for new screenshots. If you tap &quot;Disagree&quot;, the app closes and asks again the next time you open it. You can withdraw your consent at any time in Settings &gt; Privacy. Withdrawing stops all scanning and background work, and the consent screen is shown again.</p>
+<h3>3. Permissions and why they are used</h3>
+<p>Nibras Shots asks for permissions only after you agree to this policy.</p>
+<ul>
+<li>Photos and images (READ_MEDIA_IMAGES on Android 13 and newer, READ_MEDIA_VISUAL_USER_SELECTED on Android 14 and newer, READ_EXTERNAL_STORAGE on Android 12 and older): to find the screenshots saved on your phone and read them so their text can be indexed. On Android 14 and newer you may choose to allow only selected photos. Nibras Shots works only with the photos you allow, and you can also add images yourself with the system photo or file picker.</li>
+<li>Fingerprint and face unlock (USE_BIOMETRIC, and USE_FINGERPRINT on older Android versions): only if you turn on the app lock, to unlock Nibras Shots with your fingerprint or face. The biometric check is done by Android; Nibras Shots never sees or stores your fingerprint or face data.</li>
+<li>Start after restart (RECEIVE_BOOT_COMPLETED): to restart the automatic background check for new screenshots after the phone restarts, only if automatic scanning is on and you have agreed to this policy.</li>
+<li>Added by the Android background-work library (WAKE_LOCK, FOREGROUND_SERVICE, ACCESS_NETWORK_STATE): used by Android&#x27;s WorkManager to schedule background scans. ACCESS_NETWORK_STATE only lets that library check network conditions for scheduling; Nibras Shots itself has no internet permission.</li>
+</ul>
+<p>Nibras Shots does not use the camera, microphone, location, contacts, phone or SMS.</p>
+<h3>4. Text recognition on the device</h3>
+<p>Nibras Shots reads text in screenshots with the Google ML Kit text recognition library, which is bundled inside the app. The model is included in the app, so nothing is downloaded. Recognition runs entirely on your phone and does not need Google Play services. It currently reads Latin-script text (for example English, Azerbaijani, Turkish, Spanish and French); it does not yet read Arabic or Cyrillic text inside screenshots. ML Kit contains telemetry code, but it cannot send anything because Nibras Shots has no internet permission.</p>
+<h3>5. What is stored on your device</h3>
+<p>All data stays in Nibras Shots&#x27;s own storage on your phone:</p>
+<ul>
+<li>an index of your screenshots: file name, folder, date, size, image fingerprints used to find duplicates;</li>
+<li>the text recognized in each screenshot, and details found in it such as dates, prices, phone numbers, e-mail addresses, links and booking references;</li>
+<li>categories, your category corrections, folders, notes and favorites;</li>
+<li>your search history and suggestions;</li>
+<li>your settings, including language, theme, lock settings and a protected (hashed) form of your PIN;</li>
+<li>your consent choice;</li>
+<li>copies of images that you import yourself with the picker, and temporary backup files in the app cache.</li>
+</ul>
+<p>The screenshot image files themselves stay where your phone saved them, except images you import with the picker, which are copied into the app.</p>
+<h3>6. Backups</h3>
+<p>You can export a backup file and restore it later. The backup is a file that you save or share yourself; Nibras Shots does not upload it. The backup is not encrypted and contains the recognized text and your folders, notes and search history, so keep it somewhere safe. Android&#x27;s automatic cloud backup and device-to-device transfer are turned off for Nibras Shots.</p>
+<h3>7. No internet</h3>
+<p>Nibras Shots does not have the internet permission. Neither the app nor the libraries inside it can connect to the internet.</p>
+<h3>8. No sharing with third parties</h3>
+<p>Nibras Shots does not share your data with the developer or with any third party. Actions you start yourself, such as sharing a screenshot or a backup, opening a link, calling a phone number or adding a date to your calendar, are handed to the app you choose, and that app&#x27;s own privacy policy applies.</p>
+<h3>9. Deleting your data</h3>
+<ul>
+<li>Delete a single screenshot from the Nibras Shots index in the viewer; you can also choose to delete the file from your phone.</li>
+<li>Settings &gt; Clear Local Vault Index removes the index, recognized text, folders, notes, search history, category corrections, imported copies and cached backup files.</li>
+<li>Uninstalling Nibras Shots, or Android Settings &gt; Apps &gt; Nibras Shots &gt; Storage &gt; Clear data, removes all data stored by the app.</li>
+<li>Backup files you saved elsewhere must be deleted by you.</li>
+</ul>
+<p>Because the developer holds no data, there is nothing to delete on any server.</p>
+<h3>10. Children</h3>
+<p>Nibras Shots does not collect personal information from anyone, including children, and is not directed at children under 13. Parents or guardians who let a child use the phone can review this policy before agreeing.</p>
+<h3>11. Changes to this policy</h3>
+<p>If this policy changes, the effective date and policy version are updated and Nibras Shots asks you to read and agree again.</p>
+<h3>12. Your privacy rights</h3>
+<p>All data Nibras Shots keeps is stored only on your device, so you can exercise these rights yourself in the app, without asking anyone:</p>
+<ul>
+<li>Access and copy: open any screenshot in the app to see its details and the text recognized in it, copy that text, or export a backup file (Settings) that contains the index, recognized text, folders, notes and search history.</li>
+<li>Correct: change a screenshot&#x27;s category, and edit folder names and folder notes in the app.</li>
+<li>Delete: remove single screenshots from the index or from your phone, or clear all indexed data in Settings, or uninstall the app (see section 9).</li>
+<li>Withdraw consent: Settings &gt; Privacy (see section 2).</li>
+</ul>
+<p>The developer holds none of your data and cannot see it. If you have a privacy question or complaint, write to nibrascode@gmail.com. You will receive a reply within 15 working days at most.</p>
+<h3>13. Contact</h3>
+<p>Developer: Nibras Code</p>
+<p>E-mail: nibrascode@gmail.com</p>
+</section>
+<section id="az" lang="az">
+<h2>Nibras Shots Məxfilik Siyasəti</h2>
+<p>Tərtibatçı: Nibras Code</p>
+<p>Qüvvəyə minmə tarixi: 23 dekabr 2026</p>
+<p>Siyasət versiyası: 1</p>
+<h3>1. Qısa icmal</h3>
+<p>Nibras Shots məxfi, oflayn işləyən skrinşot təşkilatçısıdır. O, telefonunuzdakı skrinşotları tapır, onların içindəki mətni cihazın özündə oxuyur və onları axtarmağa, çeşidləməyə və qorumağa imkan verir. Nibras Shots-un internet icazəsi yoxdur, ona görə heç nəyi heç yerə göndərə bilmir. Tərtibatçı məlumatlarınızı toplamır, almır, satmır və paylaşmır. Hesab, reklam, analitika və ya izləmə alətləri yoxdur.</p>
+<h3>2. Razılığınız</h3>
+<p>Nibras Shots-u ilk dəfə açanda və bu siyasət hər dəfə dəyişəndə sizdən bu siyasətlə razılaşmağınız istənilir. Siz &quot;Razıyam&quot; düyməsinə toxunana qədər Nibras Shots heç bir icazə istəmir, şəkillərinizi və skrinşotlarınızı oxumur, arxa planda skan və ya mətn tanımanı başlatmır və yeni skrinşotları izləmir. &quot;Razı deyiləm&quot; düyməsinə toxunsanız, tətbiq bağlanır və növbəti dəfə açanda yenidən soruşur. Razılığınızı istənilən vaxt Ayarlar &gt; Məxfilik bölməsində geri götürə bilərsiniz. Geri götürmək bütün skan və arxa plan işlərini dayandırır və razılıq ekranı yenidən göstərilir.</p>
+<h3>3. İcazələr və onların məqsədi</h3>
+<p>Nibras Shots icazələri yalnız bu siyasətlə razılaşdıqdan sonra istəyir.</p>
+<ul>
+<li>Şəkillər (Android 13 və yenisində READ_MEDIA_IMAGES, Android 14 və yenisində READ_MEDIA_VISUAL_USER_SELECTED, Android 12 və köhnəsində READ_EXTERNAL_STORAGE): telefonunuzda saxlanan skrinşotları tapmaq və mətnlərini indeksləmək üçün onları oxumaq. Android 14 və yenisində yalnız seçilmiş şəkillərə icazə verə bilərsiniz. Nibras Shots yalnız icazə verdiyiniz şəkillərlə işləyir; şəkilləri sistemin şəkil və ya fayl seçicisi ilə özünüz də əlavə edə bilərsiniz.</li>
+<li>Barmaq izi və üz ilə kiliddən çıxarma (USE_BIOMETRIC, köhnə Android versiyalarında USE_FINGERPRINT): yalnız tətbiq kilidini açsanız, Nibras Shots-u barmaq izi və ya üzlə açmaq üçün. Biometrik yoxlamanı Android edir; Nibras Shots barmaq izi və ya üz məlumatlarınızı heç vaxt görmür və saxlamır.</li>
+<li>Yenidən başladıqdan sonra işə düşmə (RECEIVE_BOOT_COMPLETED): telefon yenidən başladıqdan sonra yeni skrinşotlar üçün avtomatik arxa plan yoxlamasını yenidən başlatmaq üçün; yalnız avtomatik skan açıqdırsa və bu siyasətlə razılaşmısınızsa.</li>
+<li>Android-in arxa plan işləri kitabxanasının əlavə etdiyi icazələr (WAKE_LOCK, FOREGROUND_SERVICE, ACCESS_NETWORK_STATE): Android-in WorkManager kitabxanası tərəfindən arxa plan skanlarını planlaşdırmaq üçün istifadə olunur. ACCESS_NETWORK_STATE həmin kitabxanaya yalnız planlaşdırma üçün şəbəkə vəziyyətini yoxlamağa imkan verir; Nibras Shots-un özünün internet icazəsi yoxdur.</li>
+</ul>
+<p>Nibras Shots kamera, mikrofon, məkan, kontaktlar, telefon və ya SMS istifadə etmir.</p>
+<h3>4. Cihazda mətn tanıma</h3>
+<p>Nibras Shots skrinşotlardakı mətni tətbiqin içinə daxil edilmiş Google ML Kit mətn tanıma kitabxanası ilə oxuyur. Model tətbiqin içindədir, ona görə heç nə endirilmir. Tanıma tamamilə telefonunuzda işləyir və Google Play xidmətlərinə ehtiyac duymur. Hazırda latın qrafikalı mətni (məsələn, ingilis, Azərbaycan, türk, ispan və fransız dilləri) oxuyur; skrinşotların içindəki ərəb və ya kiril mətnini hələ oxumur. ML Kit-də telemetriya kodu var, lakin Nibras Shots-un internet icazəsi olmadığı üçün o heç nə göndərə bilmir.</p>
+<h3>5. Cihazınızda nə saxlanılır</h3>
+<p>Bütün məlumatlar telefonunuzda Nibras Shots-un öz yaddaşında qalır:</p>
+<ul>
+<li>skrinşotlarınızın indeksi: fayl adı, qovluq, tarix, ölçü, dublikatları tapmaq üçün istifadə olunan şəkil izləri;</li>
+<li>hər skrinşotda tanınan mətn və onda tapılan tarixlər, qiymətlər, telefon nömrələri, e-poçt ünvanları, linklər və bron nömrələri kimi məlumatlar;</li>
+<li>kateqoriyalar, kateqoriya düzəlişləriniz, qovluqlar, qeydlər və sevimlilər;</li>
+<li>axtarış tarixçəniz və təkliflər;</li>
+<li>ayarlarınız, o cümlədən dil, tema, kilid ayarları və PIN-in qorunan (heşlənmiş) forması;</li>
+<li>razılıq seçiminiz;</li>
+<li>seçici ilə özünüz idxal etdiyiniz şəkillərin nüsxələri və tətbiq keşindəki müvəqqəti ehtiyat nüsxə faylları.</li>
+</ul>
+<p>Skrinşot fayllarının özləri telefonunuzun saxladığı yerdə qalır; yalnız seçici ilə idxal etdiyiniz şəkillər tətbiqin içinə köçürülür.</p>
+<h3>6. Ehtiyat nüsxələr</h3>
+<p>Ehtiyat nüsxə faylını ixrac edib sonra bərpa edə bilərsiniz. Ehtiyat nüsxə sizin özünüz saxladığınız və ya paylaşdığınız fayldır; Nibras Shots onu heç yerə yükləmir. Ehtiyat nüsxə şifrələnmir və tanınan mətni, qovluqlarınızı, qeydlərinizi və axtarış tarixçənizi ehtiva edir, ona görə onu təhlükəsiz yerdə saxlayın. Android-in avtomatik bulud ehtiyat nüsxəsi və cihazdan cihaza köçürmə Nibras Shots üçün söndürülüb.</p>
+<h3>7. İnternet yoxdur</h3>
+<p>Nibras Shots-un internet icazəsi yoxdur. Nə tətbiq, nə də onun içindəki kitabxanalar internetə qoşula bilmir.</p>
+<h3>8. Üçüncü tərəflərlə paylaşım yoxdur</h3>
+<p>Nibras Shots məlumatlarınızı tərtibatçı və ya hər hansı üçüncü tərəflə paylaşmır. Özünüz başlatdığınız əməliyyatlar, məsələn skrinşotu və ya ehtiyat nüsxəni paylaşmaq, link açmaq, telefon nömrəsinə zəng etmək və ya tarixi təqvimə əlavə etmək, seçdiyiniz tətbiqə ötürülür və həmin tətbiqin öz məxfilik siyasəti tətbiq olunur.</p>
+<h3>9. Məlumatlarınızın silinməsi</h3>
+<ul>
+<li>Tək bir skrinşotu baxış ekranında Nibras Shots indeksindən silin; faylı telefonunuzdan silməyi də seçə bilərsiniz.</li>
+<li>Ayarlar &gt; Yerli indeksi təmizlə: indeksi, tanınan mətni, qovluqları, qeydləri, axtarış tarixçəsini, kateqoriya düzəlişlərini, idxal edilmiş nüsxələri və keşdəki ehtiyat nüsxə fayllarını silir.</li>
+<li>Nibras Shots-u silmək və ya Android Ayarları &gt; Tətbiqlər &gt; Nibras Shots &gt; Yaddaş &gt; Məlumatları təmizləmək tətbiqin saxladığı bütün məlumatları silir.</li>
+<li>Başqa yerdə saxladığınız ehtiyat nüsxə fayllarını özünüz silməlisiniz.</li>
+</ul>
+<p>Tərtibatçı heç bir məlumat saxlamadığı üçün heç bir serverdə silinəcək bir şey yoxdur.</p>
+<h3>10. Uşaqlar</h3>
+<p>Nibras Shots heç kimdən, o cümlədən uşaqlardan şəxsi məlumat toplamır və 13 yaşdan kiçik uşaqlar üçün nəzərdə tutulmayıb. Uşağa telefondan istifadə etməyə icazə verən valideynlər və ya qəyyumlar razılaşmazdan əvvəl bu siyasəti nəzərdən keçirə bilərlər.</p>
+<h3>11. Bu siyasətdə dəyişikliklər</h3>
+<p>Bu siyasət dəyişərsə, qüvvəyə minmə tarixi və siyasət versiyası yenilənir və Nibras Shots sizdən yenidən oxuyub razılaşmağınızı istəyir.</p>
+<h3>12. Məxfilik hüquqlarınız</h3>
+<p>Nibras Shots-un saxladığı bütün məlumatlar yalnız cihazınızda saxlanılır, ona görə bu hüquqlardan heç kimə müraciət etmədən tətbiqin içində özünüz istifadə edə bilərsiniz:</p>
+<ul>
+<li>Baxmaq və surətini almaq: istənilən skrinşotu tətbiqdə açaraq onun məlumatlarını və tanınan mətni görə, həmin mətni kopyalaya və ya indeksi, tanınan mətni, qovluqları, qeydləri və axtarış tarixçəsini ehtiva edən ehtiyat nüsxə faylını ixrac edə bilərsiniz (Ayarlar).</li>
+<li>Düzəltmək: skrinşotun kateqoriyasını dəyişə, qovluq adlarını və qovluq qeydlərini tətbiqdə redaktə edə bilərsiniz.</li>
+<li>Silmək: tək skrinşotları indeksdən və ya telefonunuzdan silə, Ayarlarda bütün indekslənmiş məlumatları təmizləyə və ya tətbiqi silə bilərsiniz (9-cu bölməyə baxın).</li>
+<li>Razılığı geri götürmək: Ayarlar &gt; Məxfilik (2-ci bölməyə baxın).</li>
+</ul>
+<p>Tərtibatçı məlumatlarınızın heç birini saxlamır və onları görə bilmir. Məxfiliklə bağlı sualınız və ya şikayətiniz varsa, nibrascode@gmail.com ünvanına yazın. Ən geci 15 iş günü ərzində cavab alacaqsınız.</p>
+<h3>13. Əlaqə</h3>
+<p>Tərtibatçı: Nibras Code</p>
+<p>E-poçt: nibrascode@gmail.com</p>
+</section>
+<section id="tr" lang="tr">
+<h2>Nibras Shots Gizlilik Politikası</h2>
+<p>Geliştirici: Nibras Code</p>
+<p>Yürürlük tarihi: 23 Aralık 2026</p>
+<p>Politika sürümü: 1</p>
+<h3>1. Özet</h3>
+<p>Nibras Shots gizli, çevrimdışı çalışan bir ekran görüntüsü düzenleyicisidir. Telefonunuzdaki ekran görüntülerini bulur, içlerindeki metni cihazın kendisinde okur ve bunları aramanıza, sıralamanıza ve korumanıza olanak tanır. Nibras Shots&#x27;un internet izni yoktur, bu yüzden hiçbir şeyi hiçbir yere gönderemez. Geliştirici verilerinizi toplamaz, almaz, satmaz ve paylaşmaz. Hesap, reklam, analiz veya izleme aracı yoktur.</p>
+<h3>2. Onayınız</h3>
+<p>Nibras Shots&#x27;u ilk açtığınızda ve bu politika her değiştiğinde bu politikayı kabul etmeniz istenir. &quot;Kabul ediyorum&quot; düğmesine dokunana kadar Nibras Shots hiçbir izin istemez, fotoğraflarınızı veya ekran görüntülerinizi okumaz, arka planda tarama veya metin tanıma başlatmaz ve yeni ekran görüntülerini izlemez. &quot;Kabul etmiyorum&quot; düğmesine dokunursanız uygulama kapanır ve bir sonraki açışınızda yeniden sorar. Onayınızı istediğiniz zaman Ayarlar &gt; Gizlilik bölümünden geri çekebilirsiniz. Geri çekmek tüm taramayı ve arka plan işlerini durdurur ve onay ekranı yeniden gösterilir.</p>
+<h3>3. İzinler ve amaçları</h3>
+<p>Nibras Shots izinleri yalnızca bu politikayı kabul ettikten sonra ister.</p>
+<ul>
+<li>Fotoğraflar ve görseller (Android 13 ve üzerinde READ_MEDIA_IMAGES, Android 14 ve üzerinde READ_MEDIA_VISUAL_USER_SELECTED, Android 12 ve öncesinde READ_EXTERNAL_STORAGE): telefonunuzda kayıtlı ekran görüntülerini bulmak ve metinlerinin dizine eklenmesi için okumak. Android 14 ve üzerinde yalnızca seçtiğiniz fotoğraflara izin verebilirsiniz. Nibras Shots yalnızca izin verdiğiniz fotoğraflarla çalışır; görselleri sistemin fotoğraf veya dosya seçicisiyle kendiniz de ekleyebilirsiniz.</li>
+<li>Parmak izi ve yüzle kilit açma (USE_BIOMETRIC, eski Android sürümlerinde USE_FINGERPRINT): yalnızca uygulama kilidini açarsanız, Nibras Shots&#x27;u parmak iziniz veya yüzünüzle açmak için. Biyometrik kontrolü Android yapar; Nibras Shots parmak izi veya yüz verilerinizi asla görmez ve saklamaz.</li>
+<li>Yeniden başlatmadan sonra çalışma (RECEIVE_BOOT_COMPLETED): telefon yeniden başladıktan sonra yeni ekran görüntüleri için otomatik arka plan kontrolünü yeniden başlatmak için; yalnızca otomatik tarama açıksa ve bu politikayı kabul ettiyseniz.</li>
+<li>Android&#x27;in arka plan işleri kitaplığının eklediği izinler (WAKE_LOCK, FOREGROUND_SERVICE, ACCESS_NETWORK_STATE): Android&#x27;in WorkManager kitaplığı tarafından arka plan taramalarını zamanlamak için kullanılır. ACCESS_NETWORK_STATE bu kitaplığın yalnızca zamanlama için ağ durumunu denetlemesine izin verir; Nibras Shots&#x27;un kendisinin internet izni yoktur.</li>
+</ul>
+<p>Nibras Shots kamera, mikrofon, konum, kişiler, telefon veya SMS kullanmaz.</p>
+<h3>4. Cihazda metin tanıma</h3>
+<p>Nibras Shots ekran görüntülerindeki metni uygulamanın içine gömülü Google ML Kit metin tanıma kitaplığıyla okur. Model uygulamanın içinde yer alır, bu yüzden hiçbir şey indirilmez. Tanıma tamamen telefonunuzda çalışır ve Google Play hizmetlerine ihtiyaç duymaz. Şu anda Latin harfli metni (örneğin İngilizce, Azerbaycanca, Türkçe, İspanyolca ve Fransızca) okur; ekran görüntülerinin içindeki Arapça veya Kiril metni henüz okumaz. ML Kit telemetri kodu içerir, ancak Nibras Shots&#x27;un internet izni olmadığı için hiçbir şey gönderemez.</p>
+<h3>5. Cihazınızda neler saklanır</h3>
+<p>Tüm veriler telefonunuzda Nibras Shots&#x27;un kendi depolama alanında kalır:</p>
+<ul>
+<li>ekran görüntülerinizin dizini: dosya adı, klasör, tarih, boyut, kopyaları bulmak için kullanılan görsel parmak izleri;</li>
+<li>her ekran görüntüsünde tanınan metin ve içinde bulunan tarihler, fiyatlar, telefon numaraları, e-posta adresleri, bağlantılar ve rezervasyon numaraları gibi bilgiler;</li>
+<li>kategoriler, kategori düzeltmeleriniz, klasörler, notlar ve favoriler;</li>
+<li>arama geçmişiniz ve öneriler;</li>
+<li>dil, tema, kilit ayarları ve PIN&#x27;inizin korumalı (özetlenmiş) biçimi dahil ayarlarınız;</li>
+<li>onay seçiminiz;</li>
+<li>seçiciyle kendiniz içe aktardığınız görsellerin kopyaları ve uygulama önbelleğindeki geçici yedek dosyaları.</li>
+</ul>
+<p>Ekran görüntüsü dosyalarının kendisi telefonunuzun kaydettiği yerde kalır; yalnızca seçiciyle içe aktardığınız görseller uygulamaya kopyalanır.</p>
+<h3>6. Yedekler</h3>
+<p>Bir yedek dosyası dışa aktarabilir ve daha sonra geri yükleyebilirsiniz. Yedek, kendinizin kaydettiği veya paylaştığı bir dosyadır; Nibras Shots onu hiçbir yere yüklemez. Yedek şifrelenmez ve tanınan metni, klasörlerinizi, notlarınızı ve arama geçmişinizi içerir, bu yüzden güvenli bir yerde saklayın. Android&#x27;in otomatik bulut yedeklemesi ve cihazdan cihaza aktarım Nibras Shots için kapalıdır.</p>
+<h3>7. İnternet yok</h3>
+<p>Nibras Shots&#x27;un internet izni yoktur. Ne uygulama ne de içindeki kitaplıklar internete bağlanabilir.</p>
+<h3>8. Üçüncü taraflarla paylaşım yok</h3>
+<p>Nibras Shots verilerinizi geliştiriciyle veya herhangi bir üçüncü tarafla paylaşmaz. Kendinizin başlattığı işlemler, örneğin bir ekran görüntüsünü veya yedeği paylaşmak, bir bağlantı açmak, bir telefon numarasını aramak veya bir tarihi takvime eklemek, seçtiğiniz uygulamaya aktarılır ve o uygulamanın kendi gizlilik politikası geçerli olur.</p>
+<h3>9. Verilerinizi silme</h3>
+<ul>
+<li>Tek bir ekran görüntüsünü görüntüleyicide Nibras Shots dizininden silin; dosyayı telefonunuzdan silmeyi de seçebilirsiniz.</li>
+<li>Ayarlar &gt; Yerel dizini temizle: dizini, tanınan metni, klasörleri, notları, arama geçmişini, kategori düzeltmelerini, içe aktarılan kopyaları ve önbellekteki yedek dosyalarını siler.</li>
+<li>Nibras Shots&#x27;u kaldırmak veya Android Ayarları &gt; Uygulamalar &gt; Nibras Shots &gt; Depolama &gt; Verileri temizle, uygulamanın sakladığı tüm verileri siler.</li>
+<li>Başka bir yere kaydettiğiniz yedek dosyalarını kendiniz silmelisiniz.</li>
+</ul>
+<p>Geliştirici hiçbir veri tutmadığı için herhangi bir sunucuda silinecek bir şey yoktur.</p>
+<h3>10. Çocuklar</h3>
+<p>Nibras Shots çocuklar dahil hiç kimseden kişisel bilgi toplamaz ve 13 yaşından küçük çocuklara yönelik değildir. Çocuğun telefonu kullanmasına izin veren ebeveynler veya veliler, kabul etmeden önce bu politikayı inceleyebilir.</p>
+<h3>11. Bu politikadaki değişiklikler</h3>
+<p>Bu politika değişirse yürürlük tarihi ve politika sürümü güncellenir ve Nibras Shots sizden yeniden okuyup kabul etmenizi ister.</p>
+<h3>12. Gizlilik haklarınız</h3>
+<p>Nibras Shots&#x27;un tuttuğu tüm veriler yalnızca cihazınızda saklanır, bu yüzden bu hakları kimseye başvurmadan uygulamanın içinde kendiniz kullanabilirsiniz:</p>
+<ul>
+<li>Erişim ve kopyalama: herhangi bir ekran görüntüsünü uygulamada açarak ayrıntılarını ve tanınan metni görebilir, bu metni kopyalayabilir veya dizini, tanınan metni, klasörleri, notları ve arama geçmişini içeren bir yedek dosyası dışa aktarabilirsiniz (Ayarlar).</li>
+<li>Düzeltme: bir ekran görüntüsünün kategorisini değiştirebilir, klasör adlarını ve klasör notlarını uygulamada düzenleyebilirsiniz.</li>
+<li>Silme: tek tek ekran görüntülerini dizinden veya telefonunuzdan kaldırabilir, Ayarlar&#x27;da dizine eklenen tüm verileri temizleyebilir veya uygulamayı kaldırabilirsiniz (9. bölüme bakın).</li>
+<li>Onayı geri çekme: Ayarlar &gt; Gizlilik (2. bölüme bakın).</li>
+</ul>
+<p>Geliştirici verilerinizin hiçbirini tutmaz ve göremez. Gizlilikle ilgili bir sorunuz veya şikayetiniz varsa nibrascode@gmail.com adresine yazın. En geç 15 iş günü içinde yanıt alırsınız.</p>
+<h3>13. İletişim</h3>
+<p>Geliştirici: Nibras Code</p>
+<p>E-posta: nibrascode@gmail.com</p>
+</section>
+<section id="ru" lang="ru">
+<h2>Политика конфиденциальности Nibras Shots</h2>
+<p>Разработчик: Nibras Code</p>
+<p>Дата вступления в силу: 23 декабря 2026 г.</p>
+<p>Версия политики: 1</p>
+<h3>1. Кратко</h3>
+<p>Nibras Shots — это личный офлайн-органайзер скриншотов. Он находит скриншоты на вашем телефоне, читает текст внутри них на самом устройстве и позволяет искать, сортировать и защищать их. У Nibras Shots нет разрешения на доступ в интернет, поэтому он не может ничего никуда отправить. Разработчик не собирает, не получает, не продаёт и не передаёт ваши данные. Нет учётных записей, рекламы, аналитики и средств отслеживания.</p>
+<h3>2. Ваше согласие</h3>
+<p>При первом запуске Nibras Shots, а также при каждом изменении этой политики вас просят согласиться с ней. Пока вы не нажмёте «Согласен», Nibras Shots не запрашивает никаких разрешений, не читает ваши фотографии и скриншоты, не запускает фоновое сканирование или распознавание текста и не отслеживает новые скриншоты. Если вы нажмёте «Не согласен», приложение закроется и спросит снова при следующем запуске. Вы можете отозвать согласие в любой момент в разделе Настройки &gt; Конфиденциальность. Отзыв останавливает всё сканирование и фоновую работу, и экран согласия показывается снова.</p>
+<h3>3. Разрешения и их назначение</h3>
+<p>Nibras Shots запрашивает разрешения только после того, как вы согласились с этой политикой.</p>
+<ul>
+<li>Фотографии и изображения (READ_MEDIA_IMAGES на Android 13 и новее, READ_MEDIA_VISUAL_USER_SELECTED на Android 14 и новее, READ_EXTERNAL_STORAGE на Android 12 и старше): чтобы находить скриншоты, сохранённые на телефоне, и читать их для индексации текста. На Android 14 и новее можно разрешить доступ только к выбранным фотографиям. Nibras Shots работает только с разрешёнными фотографиями; изображения можно также добавить самостоятельно через системный выбор фото или файлов.</li>
+<li>Разблокировка отпечатком и лицом (USE_BIOMETRIC, а также USE_FINGERPRINT на старых версиях Android): только если вы включили блокировку приложения, чтобы открывать Nibras Shots отпечатком пальца или лицом. Биометрическую проверку выполняет Android; Nibras Shots никогда не видит и не хранит данные вашего отпечатка или лица.</li>
+<li>Запуск после перезагрузки (RECEIVE_BOOT_COMPLETED): чтобы возобновить автоматическую фоновую проверку новых скриншотов после перезагрузки телефона, только если автоматическое сканирование включено и вы согласились с этой политикой.</li>
+<li>Разрешения, добавленные библиотекой фоновой работы Android (WAKE_LOCK, FOREGROUND_SERVICE, ACCESS_NETWORK_STATE): используются библиотекой WorkManager для планирования фонового сканирования. ACCESS_NETWORK_STATE позволяет этой библиотеке лишь проверять состояние сети для планирования; у самого Nibras Shots нет разрешения на доступ в интернет.</li>
+</ul>
+<p>Nibras Shots не использует камеру, микрофон, геолокацию, контакты, телефон и SMS.</p>
+<h3>4. Распознавание текста на устройстве</h3>
+<p>Nibras Shots читает текст на скриншотах с помощью библиотеки распознавания текста Google ML Kit, встроенной в приложение. Модель входит в состав приложения, поэтому ничего не загружается. Распознавание выполняется полностью на вашем телефоне и не требует сервисов Google Play. Сейчас оно читает текст на латинице (например, английский, азербайджанский, турецкий, испанский и французский); арабский текст и текст на кириллице внутри скриншотов пока не распознаются. ML Kit содержит код телеметрии, но он не может ничего отправить, потому что у Nibras Shots нет разрешения на доступ в интернет.</p>
+<h3>5. Что хранится на вашем устройстве</h3>
+<p>Все данные остаются в собственном хранилище Nibras Shots на вашем телефоне:</p>
+<ul>
+<li>индекс ваших скриншотов: имя файла, папка, дата, размер, отпечатки изображений для поиска дубликатов;</li>
+<li>текст, распознанный на каждом скриншоте, и найденные в нём сведения, такие как даты, цены, номера телефонов, адреса электронной почты, ссылки и номера бронирования;</li>
+<li>категории, ваши исправления категорий, папки, заметки и избранное;</li>
+<li>история поиска и подсказки;</li>
+<li>ваши настройки, включая язык, тему, настройки блокировки и защищённую (хешированную) форму PIN-кода;</li>
+<li>ваш выбор согласия;</li>
+<li>копии изображений, которые вы сами импортировали через выбор файлов, и временные файлы резервных копий в кэше приложения.</li>
+</ul>
+<p>Сами файлы скриншотов остаются там, где их сохранил телефон, кроме изображений, импортированных через выбор файлов, которые копируются в приложение.</p>
+<h3>6. Резервные копии</h3>
+<p>Вы можете экспортировать файл резервной копии и позже восстановить его. Резервная копия — это файл, который вы сохраняете или отправляете сами; Nibras Shots никуда его не загружает. Резервная копия не зашифрована и содержит распознанный текст, ваши папки, заметки и историю поиска, поэтому храните её в надёжном месте. Автоматическое облачное резервное копирование Android и перенос с устройства на устройство для Nibras Shots отключены.</p>
+<h3>7. Без интернета</h3>
+<p>У Nibras Shots нет разрешения на доступ в интернет. Ни приложение, ни библиотеки внутри него не могут подключиться к интернету.</p>
+<h3>8. Без передачи третьим лицам</h3>
+<p>Nibras Shots не передаёт ваши данные разработчику или каким-либо третьим лицам. Действия, которые вы запускаете сами, например отправка скриншота или резервной копии, открытие ссылки, звонок по номеру телефона или добавление даты в календарь, передаются выбранному вами приложению, и на них распространяется политика конфиденциальности этого приложения.</p>
+<h3>9. Удаление данных</h3>
+<ul>
+<li>Удалите отдельный скриншот из индекса Nibras Shots в окне просмотра; можно также удалить файл с телефона.</li>
+<li>Настройки &gt; Очистить локальный индекс удаляет индекс, распознанный текст, папки, заметки, историю поиска, исправления категорий, импортированные копии и файлы резервных копий в кэше.</li>
+<li>Удаление Nibras Shots или Настройки Android &gt; Приложения &gt; Nibras Shots &gt; Память &gt; Очистить данные удаляет все данные, сохранённые приложением.</li>
+<li>Файлы резервных копий, сохранённые в другом месте, нужно удалить самостоятельно.</li>
+</ul>
+<p>Поскольку разработчик не хранит никаких данных, на серверах нечего удалять.</p>
+<h3>10. Дети</h3>
+<p>Nibras Shots не собирает личную информацию ни у кого, включая детей, и не предназначен для детей младше 13 лет. Родители или опекуны, разрешающие ребёнку пользоваться телефоном, могут ознакомиться с этой политикой до согласия.</p>
+<h3>11. Изменения политики</h3>
+<p>Если эта политика изменится, дата вступления в силу и версия политики будут обновлены, и Nibras Shots попросит вас снова прочитать её и согласиться.</p>
+<h3>12. Ваши права на конфиденциальность</h3>
+<p>Все данные, которые хранит Nibras Shots, находятся только на вашем устройстве, поэтому вы можете реализовать эти права самостоятельно в приложении, ни к кому не обращаясь:</p>
+<ul>
+<li>Доступ и копирование: откройте любой скриншот в приложении, чтобы увидеть его сведения и распознанный текст, скопировать этот текст или экспортировать файл резервной копии (Настройки), содержащий индекс, распознанный текст, папки, заметки и историю поиска.</li>
+<li>Исправление: измените категорию скриншота, отредактируйте названия папок и заметки к папкам в приложении.</li>
+<li>Удаление: удалите отдельные скриншоты из индекса или с телефона, очистите все проиндексированные данные в Настройках или удалите приложение (см. раздел 9).</li>
+<li>Отзыв согласия: Настройки &gt; Конфиденциальность (см. раздел 2).</li>
+</ul>
+<p>Разработчик не хранит ваши данные и не может их видеть. Если у вас есть вопрос или жалоба о конфиденциальности, напишите на nibrascode@gmail.com. Вы получите ответ не позднее чем через 15 рабочих дней.</p>
+<h3>13. Контакты</h3>
+<p>Разработчик: Nibras Code</p>
+<p>Эл. почта: nibrascode@gmail.com</p>
+</section>
+<section id="ar" lang="ar" dir="rtl">
+<h2>سياسة الخصوصية لتطبيق Nibras Shots</h2>
+<p>المطوّر: Nibras Code</p>
+<p>تاريخ السريان: 23 ديسمبر 2026</p>
+<p>إصدار السياسة: 1</p>
+<h3>1. ملخص</h3>
+<p>Nibras Shots منظّم خاص للقطات الشاشة يعمل دون اتصال. يعثر على لقطات الشاشة الموجودة في هاتفك، ويقرأ النص الموجود داخلها على الجهاز نفسه، ويتيح لك البحث فيها وترتيبها وحمايتها. لا يملك Nibras Shots إذن الإنترنت، لذلك لا يمكنه إرسال أي شيء إلى أي مكان. لا يجمع المطوّر بياناتك ولا يتلقاها ولا يبيعها ولا يشاركها. لا توجد حسابات ولا إعلانات ولا أدوات تحليل أو تتبّع.</p>
+<h3>2. موافقتك</h3>
+<p>عند فتح Nibras Shots لأول مرة، وكلما تغيّرت هذه السياسة، يُطلب منك الموافقة عليها. إلى أن تضغط على &quot;أوافق&quot;، لا يطلب Nibras Shots أي إذن، ولا يقرأ صورك أو لقطات شاشتك، ولا يبدأ الفحص في الخلفية أو التعرّف على النص، ولا يراقب لقطات الشاشة الجديدة. إذا ضغطت على &quot;لا أوافق&quot;، يُغلق التطبيق ويسألك مرة أخرى في المرة التالية التي تفتحه فيها. يمكنك سحب موافقتك في أي وقت من الإعدادات &gt; الخصوصية. يؤدي السحب إلى إيقاف كل عمليات الفحص والعمل في الخلفية، وتظهر شاشة الموافقة مرة أخرى.</p>
+<h3>3. الأذونات وسبب استخدامها</h3>
+<p>لا يطلب Nibras Shots الأذونات إلا بعد موافقتك على هذه السياسة.</p>
+<ul>
+<li>الصور (READ_MEDIA_IMAGES على Android 13 والأحدث، وREAD_MEDIA_VISUAL_USER_SELECTED على Android 14 والأحدث، وREAD_EXTERNAL_STORAGE على Android 12 والأقدم): للعثور على لقطات الشاشة المحفوظة في هاتفك وقراءتها لفهرسة نصها. على Android 14 والأحدث يمكنك السماح بصور محددة فقط. يعمل Nibras Shots فقط مع الصور التي تسمح بها، ويمكنك أيضًا إضافة صور بنفسك عبر منتقي الصور أو الملفات في النظام.</li>
+<li>فتح القفل ببصمة الإصبع والوجه (USE_BIOMETRIC، وUSE_FINGERPRINT في إصدارات Android الأقدم): فقط إذا فعّلت قفل التطبيق، لفتح Nibras Shots ببصمة إصبعك أو وجهك. يتولى Android التحقق البيومتري؛ ولا يرى Nibras Shots بيانات بصمتك أو وجهك ولا يخزنها أبدًا.</li>
+<li>التشغيل بعد إعادة التشغيل (RECEIVE_BOOT_COMPLETED): لإعادة تشغيل الفحص التلقائي في الخلفية بحثًا عن لقطات شاشة جديدة بعد إعادة تشغيل الهاتف، فقط إذا كان الفحص التلقائي مفعّلًا وكنت قد وافقت على هذه السياسة.</li>
+<li>أذونات تضيفها مكتبة العمل في الخلفية من Android (WAKE_LOCK وFOREGROUND_SERVICE وACCESS_NETWORK_STATE): تستخدمها مكتبة WorkManager في Android لجدولة الفحص في الخلفية. يسمح ACCESS_NETWORK_STATE لتلك المكتبة فقط بالتحقق من حالة الشبكة لأغراض الجدولة؛ ولا يملك Nibras Shots نفسه إذن الإنترنت.</li>
+</ul>
+<p>لا يستخدم Nibras Shots الكاميرا أو الميكروفون أو الموقع أو جهات الاتصال أو الهاتف أو الرسائل النصية.</p>
+<h3>4. التعرّف على النص على الجهاز</h3>
+<p>يقرأ Nibras Shots النص في لقطات الشاشة باستخدام مكتبة Google ML Kit للتعرّف على النص المضمّنة داخل التطبيق. النموذج مضمّن في التطبيق، لذلك لا يتم تنزيل أي شيء. يجري التعرّف بالكامل على هاتفك ولا يحتاج إلى خدمات Google Play. يقرأ حاليًا النص المكتوب بالحروف اللاتينية (مثل الإنجليزية والأذربيجانية والتركية والإسبانية والفرنسية)؛ ولا يقرأ بعد النص العربي أو المكتوب بالحروف السيريلية داخل لقطات الشاشة. تحتوي ML Kit على شيفرة للقياس عن بُعد، لكنها لا تستطيع إرسال أي شيء لأن Nibras Shots لا يملك إذن الإنترنت.</p>
+<h3>5. ما الذي يُخزَّن على جهازك</h3>
+<p>تبقى جميع البيانات في مساحة تخزين Nibras Shots الخاصة على هاتفك:</p>
+<ul>
+<li>فهرس لقطات الشاشة: اسم الملف والمجلد والتاريخ والحجم وبصمات الصور المستخدمة للعثور على النسخ المكررة؛</li>
+<li>النص المتعرَّف عليه في كل لقطة شاشة، والتفاصيل الموجودة فيه مثل التواريخ والأسعار وأرقام الهواتف وعناوين البريد الإلكتروني والروابط وأرقام الحجز؛</li>
+<li>التصنيفات وتصحيحاتك للتصنيفات والمجموعات والملاحظات والمفضلة؛</li>
+<li>سجل البحث والاقتراحات؛</li>
+<li>إعداداتك، بما فيها اللغة والمظهر وإعدادات القفل وصيغة محمية (مجزّأة) من رمز PIN الخاص بك؛</li>
+<li>اختيارك بشأن الموافقة؛</li>
+<li>نسخ الصور التي تستوردها بنفسك عبر المنتقي، وملفات النسخ الاحتياطي المؤقتة في ذاكرة التطبيق المؤقتة.</li>
+</ul>
+<p>تبقى ملفات لقطات الشاشة نفسها حيث حفظها هاتفك، باستثناء الصور التي تستوردها عبر المنتقي، إذ تُنسخ إلى داخل التطبيق.</p>
+<h3>6. النسخ الاحتياطي</h3>
+<p>يمكنك تصدير ملف نسخة احتياطية واستعادته لاحقًا. النسخة الاحتياطية ملف تحفظه أو تشاركه بنفسك؛ ولا يرفعها Nibras Shots إلى أي مكان. النسخة الاحتياطية غير مشفّرة وتتضمن النص المتعرَّف عليه ومجموعاتك وملاحظاتك وسجل البحث، لذا احتفظ بها في مكان آمن. النسخ الاحتياطي السحابي التلقائي في Android والنقل من جهاز إلى جهاز معطّلان لتطبيق Nibras Shots.</p>
+<h3>7. لا يوجد اتصال بالإنترنت</h3>
+<p>لا يملك Nibras Shots إذن الإنترنت. لا يمكن للتطبيق ولا للمكتبات الموجودة داخله الاتصال بالإنترنت.</p>
+<h3>8. لا مشاركة مع أطراف ثالثة</h3>
+<p>لا يشارك Nibras Shots بياناتك مع المطوّر أو مع أي طرف ثالث. الإجراءات التي تبدأها بنفسك، مثل مشاركة لقطة شاشة أو نسخة احتياطية، أو فتح رابط، أو الاتصال برقم هاتف، أو إضافة تاريخ إلى تقويمك، تُسلَّم إلى التطبيق الذي تختاره، وتسري عليها سياسة الخصوصية الخاصة بذلك التطبيق.</p>
+<h3>9. حذف بياناتك</h3>
+<ul>
+<li>احذف لقطة شاشة واحدة من فهرس Nibras Shots في شاشة العرض؛ ويمكنك أيضًا اختيار حذف الملف من هاتفك.</li>
+<li>الإعدادات &gt; مسح الفهرس المحلي: يحذف الفهرس والنص المتعرَّف عليه والمجموعات والملاحظات وسجل البحث وتصحيحات التصنيفات والنسخ المستوردة وملفات النسخ الاحتياطي المؤقتة.</li>
+<li>إلغاء تثبيت Nibras Shots، أو إعدادات Android &gt; التطبيقات &gt; Nibras Shots &gt; التخزين &gt; مسح البيانات، يحذف جميع البيانات التي خزّنها التطبيق.</li>
+<li>ملفات النسخ الاحتياطي التي حفظتها في مكان آخر يجب أن تحذفها بنفسك.</li>
+</ul>
+<p>ولأن المطوّر لا يحتفظ بأي بيانات، فلا يوجد شيء لحذفه على أي خادم.</p>
+<h3>10. الأطفال</h3>
+<p>لا يجمع Nibras Shots معلومات شخصية من أي شخص، بما في ذلك الأطفال، وليس موجّهًا إلى الأطفال دون سن 13 عامًا. يمكن للوالدين أو الأوصياء الذين يسمحون لطفل باستخدام الهاتف مراجعة هذه السياسة قبل الموافقة.</p>
+<h3>11. التغييرات على هذه السياسة</h3>
+<p>إذا تغيّرت هذه السياسة، يُحدَّث تاريخ السريان وإصدار السياسة، ويطلب منك Nibras Shots قراءتها والموافقة عليها مرة أخرى.</p>
+<h3>12. حقوقك في الخصوصية</h3>
+<p>جميع البيانات التي يحتفظ بها Nibras Shots مخزّنة على جهازك فقط، لذا يمكنك ممارسة هذه الحقوق بنفسك داخل التطبيق دون الحاجة إلى طلب ذلك من أي جهة:</p>
+<ul>
+<li>الوصول والنسخ: افتح أي لقطة شاشة في التطبيق لرؤية تفاصيلها والنص المتعرَّف عليه فيها، وانسخ ذلك النص، أو صدّر ملف نسخة احتياطية (الإعدادات) يتضمن الفهرس والنص المتعرَّف عليه والمجموعات والملاحظات وسجل البحث.</li>
+<li>التصحيح: غيّر تصنيف لقطة الشاشة، وعدّل أسماء المجموعات وملاحظاتها في التطبيق.</li>
+<li>الحذف: احذف لقطات شاشة مفردة من الفهرس أو من هاتفك، أو امسح جميع البيانات المفهرسة من الإعدادات، أو ألغِ تثبيت التطبيق (انظر القسم 9).</li>
+<li>سحب الموافقة: الإعدادات &gt; الخصوصية (انظر القسم 2).</li>
+</ul>
+<p>لا يحتفظ المطوّر بأي من بياناتك ولا يمكنه رؤيتها. إذا كان لديك سؤال أو شكوى بشأن الخصوصية، راسلنا على nibrascode@gmail.com. ستتلقى ردًا خلال 15 يوم عمل على الأكثر.</p>
+<h3>13. التواصل</h3>
+<p>المطوّر: Nibras Code</p>
+<p>البريد الإلكتروني: nibrascode@gmail.com</p>
+</section>
+<section id="es" lang="es">
+<h2>Política de privacidad de Nibras Shots</h2>
+<p>Desarrollador: Nibras Code</p>
+<p>Fecha de entrada en vigor: 23 de diciembre de 2026</p>
+<p>Versión de la política: 1</p>
+<h3>1. Resumen</h3>
+<p>Nibras Shots es un organizador de capturas de pantalla privado y sin conexión. Encuentra las capturas de pantalla de tu teléfono, lee el texto que contienen en el propio dispositivo y te permite buscarlas, ordenarlas y protegerlas. Nibras Shots no tiene permiso de internet, por lo que no puede enviar nada a ningún sitio. El desarrollador no recopila, recibe, vende ni comparte tus datos. No hay cuentas, anuncios, analíticas ni herramientas de seguimiento.</p>
+<h3>2. Tu consentimiento</h3>
+<p>La primera vez que abres Nibras Shots, y cada vez que esta política cambie, se te pide que la aceptes. Hasta que pulses &quot;Acepto&quot;, Nibras Shots no solicita ningún permiso, no lee tus fotos ni tus capturas de pantalla, no inicia el análisis en segundo plano ni el reconocimiento de texto y no vigila si hay capturas nuevas. Si pulsas &quot;No acepto&quot;, la aplicación se cierra y vuelve a preguntarte la próxima vez que la abras. Puedes retirar tu consentimiento en cualquier momento en Ajustes &gt; Privacidad. Al retirarlo se detienen todos los análisis y el trabajo en segundo plano, y se vuelve a mostrar la pantalla de consentimiento.</p>
+<h3>3. Permisos y para qué se usan</h3>
+<p>Nibras Shots solo pide permisos después de que aceptes esta política.</p>
+<ul>
+<li>Fotos e imágenes (READ_MEDIA_IMAGES en Android 13 y posteriores, READ_MEDIA_VISUAL_USER_SELECTED en Android 14 y posteriores, READ_EXTERNAL_STORAGE en Android 12 y anteriores): para encontrar las capturas de pantalla guardadas en tu teléfono y leerlas para indexar su texto. En Android 14 y posteriores puedes permitir solo las fotos que elijas. Nibras Shots solo trabaja con las fotos que permites, y también puedes añadir imágenes tú mismo con el selector de fotos o archivos del sistema.</li>
+<li>Desbloqueo con huella y rostro (USE_BIOMETRIC y USE_FINGERPRINT en versiones antiguas de Android): solo si activas el bloqueo de la aplicación, para abrir Nibras Shots con tu huella o tu rostro. La comprobación biométrica la realiza Android; Nibras Shots nunca ve ni guarda los datos de tu huella o tu rostro.</li>
+<li>Inicio tras reiniciar (RECEIVE_BOOT_COMPLETED): para reanudar la comprobación automática en segundo plano de nuevas capturas después de reiniciar el teléfono, solo si el análisis automático está activado y has aceptado esta política.</li>
+<li>Permisos añadidos por la biblioteca de trabajo en segundo plano de Android (WAKE_LOCK, FOREGROUND_SERVICE, ACCESS_NETWORK_STATE): los usa WorkManager de Android para programar los análisis en segundo plano. ACCESS_NETWORK_STATE solo permite a esa biblioteca comprobar el estado de la red para la programación; Nibras Shots en sí no tiene permiso de internet.</li>
+</ul>
+<p>Nibras Shots no usa la cámara, el micrófono, la ubicación, los contactos, el teléfono ni los SMS.</p>
+<h3>4. Reconocimiento de texto en el dispositivo</h3>
+<p>Nibras Shots lee el texto de las capturas con la biblioteca de reconocimiento de texto Google ML Kit, incluida dentro de la aplicación. El modelo viene dentro de la aplicación, así que no se descarga nada. El reconocimiento se ejecuta por completo en tu teléfono y no necesita los servicios de Google Play. Actualmente lee texto en alfabeto latino (por ejemplo, inglés, azerbaiyano, turco, español y francés); todavía no lee texto en árabe ni en cirílico dentro de las capturas. ML Kit contiene código de telemetría, pero no puede enviar nada porque Nibras Shots no tiene permiso de internet.</p>
+<h3>5. Qué se guarda en tu dispositivo</h3>
+<p>Todos los datos permanecen en el almacenamiento propio de Nibras Shots en tu teléfono:</p>
+<ul>
+<li>un índice de tus capturas: nombre de archivo, carpeta, fecha, tamaño y huellas de imagen usadas para encontrar duplicados;</li>
+<li>el texto reconocido en cada captura y los datos encontrados en él, como fechas, precios, números de teléfono, direcciones de correo, enlaces y referencias de reserva;</li>
+<li>categorías, tus correcciones de categorías, carpetas, notas y favoritos;</li>
+<li>tu historial de búsqueda y las sugerencias;</li>
+<li>tus ajustes, incluidos idioma, tema, ajustes de bloqueo y una forma protegida (hash) de tu PIN;</li>
+<li>tu decisión de consentimiento;</li>
+<li>copias de las imágenes que importas tú mismo con el selector y archivos de copia de seguridad temporales en la caché de la aplicación.</li>
+</ul>
+<p>Los archivos de las capturas permanecen donde los guardó tu teléfono, salvo las imágenes que importas con el selector, que se copian dentro de la aplicación.</p>
+<h3>6. Copias de seguridad</h3>
+<p>Puedes exportar un archivo de copia de seguridad y restaurarlo más tarde. La copia de seguridad es un archivo que guardas o compartes tú mismo; Nibras Shots no lo sube a ningún sitio. La copia de seguridad no está cifrada y contiene el texto reconocido y tus carpetas, notas e historial de búsqueda, así que guárdala en un lugar seguro. La copia de seguridad automática en la nube de Android y la transferencia entre dispositivos están desactivadas para Nibras Shots.</p>
+<h3>7. Sin internet</h3>
+<p>Nibras Shots no tiene el permiso de internet. Ni la aplicación ni las bibliotecas que contiene pueden conectarse a internet.</p>
+<h3>8. Sin compartir con terceros</h3>
+<p>Nibras Shots no comparte tus datos con el desarrollador ni con terceros. Las acciones que inicias tú, como compartir una captura o una copia de seguridad, abrir un enlace, llamar a un número de teléfono o añadir una fecha a tu calendario, se entregan a la aplicación que elijas, y se aplica la política de privacidad de esa aplicación.</p>
+<h3>9. Eliminar tus datos</h3>
+<ul>
+<li>Elimina una captura del índice de Nibras Shots en el visor; también puedes elegir borrar el archivo de tu teléfono.</li>
+<li>Ajustes &gt; Borrar índice local elimina el índice, el texto reconocido, las carpetas, las notas, el historial de búsqueda, las correcciones de categorías, las copias importadas y los archivos de copia de seguridad en caché.</li>
+<li>Desinstalar Nibras Shots, o Ajustes de Android &gt; Aplicaciones &gt; Nibras Shots &gt; Almacenamiento &gt; Borrar datos, elimina todos los datos guardados por la aplicación.</li>
+<li>Los archivos de copia de seguridad que hayas guardado en otro lugar debes eliminarlos tú.</li>
+</ul>
+<p>Como el desarrollador no conserva ningún dato, no hay nada que eliminar en ningún servidor.</p>
+<h3>10. Menores</h3>
+<p>Nibras Shots no recopila información personal de nadie, incluidos los menores, y no está dirigido a menores de 13 años. Los padres o tutores que permitan a un menor usar el teléfono pueden revisar esta política antes de aceptar.</p>
+<h3>11. Cambios en esta política</h3>
+<p>Si esta política cambia, se actualizan la fecha de entrada en vigor y la versión de la política, y Nibras Shots te pide que la leas y la aceptes de nuevo.</p>
+<h3>12. Tus derechos de privacidad</h3>
+<p>Todos los datos que guarda Nibras Shots se almacenan solo en tu dispositivo, así que puedes ejercer estos derechos tú mismo en la aplicación, sin pedírselo a nadie:</p>
+<ul>
+<li>Acceso y copia: abre cualquier captura en la aplicación para ver sus detalles y el texto reconocido, copia ese texto o exporta un archivo de copia de seguridad (Ajustes) que contiene el índice, el texto reconocido, las carpetas, las notas y el historial de búsqueda.</li>
+<li>Corrección: cambia la categoría de una captura y edita los nombres y las notas de las carpetas en la aplicación.</li>
+<li>Eliminación: elimina capturas individuales del índice o de tu teléfono, borra todos los datos indexados en Ajustes o desinstala la aplicación (ver sección 9).</li>
+<li>Retirar el consentimiento: Ajustes &gt; Privacidad (ver sección 2).</li>
+</ul>
+<p>El desarrollador no conserva ninguno de tus datos y no puede verlos. Si tienes una pregunta o queja sobre privacidad, escribe a nibrascode@gmail.com. Recibirás una respuesta en un plazo máximo de 15 días hábiles.</p>
+<h3>13. Contacto</h3>
+<p>Desarrollador: Nibras Code</p>
+<p>Correo electrónico: nibrascode@gmail.com</p>
+</section>
+<section id="fr" lang="fr">
+<h2>Politique de confidentialité de Nibras Shots</h2>
+<p>Développeur : Nibras Code</p>
+<p>Date d&#x27;entrée en vigueur : 23 décembre 2026</p>
+<p>Version de la politique : 1</p>
+<h3>1. Résumé</h3>
+<p>Nibras Shots est un organisateur de captures d&#x27;écran privé et hors ligne. Il trouve les captures d&#x27;écran de votre téléphone, lit le texte qu&#x27;elles contiennent sur l&#x27;appareil lui-même et vous permet de les rechercher, de les trier et de les protéger. Nibras Shots n&#x27;a pas l&#x27;autorisation d&#x27;accès à Internet, il ne peut donc rien envoyer nulle part. Le développeur ne collecte, ne reçoit, ne vend et ne partage pas vos données. Il n&#x27;y a ni compte, ni publicité, ni outil d&#x27;analyse ou de suivi.</p>
+<h3>2. Votre consentement</h3>
+<p>Lors de la première ouverture de Nibras Shots, puis à chaque modification de cette politique, il vous est demandé de l&#x27;accepter. Tant que vous n&#x27;avez pas touché « J&#x27;accepte », Nibras Shots ne demande aucune autorisation, ne lit pas vos photos ni vos captures d&#x27;écran, ne lance pas l&#x27;analyse en arrière-plan ni la reconnaissance de texte et ne surveille pas les nouvelles captures. Si vous touchez « Je refuse », l&#x27;application se ferme et vous redemande la prochaine fois que vous l&#x27;ouvrez. Vous pouvez retirer votre consentement à tout moment dans Réglages &gt; Confidentialité. Le retrait arrête toute analyse et tout travail en arrière-plan, et l&#x27;écran de consentement s&#x27;affiche à nouveau.</p>
+<h3>3. Autorisations et leur utilité</h3>
+<p>Nibras Shots ne demande des autorisations qu&#x27;après votre acceptation de cette politique.</p>
+<ul>
+<li>Photos et images (READ_MEDIA_IMAGES sur Android 13 et versions ultérieures, READ_MEDIA_VISUAL_USER_SELECTED sur Android 14 et versions ultérieures, READ_EXTERNAL_STORAGE sur Android 12 et versions antérieures) : pour trouver les captures d&#x27;écran enregistrées sur votre téléphone et les lire afin d&#x27;indexer leur texte. Sur Android 14 et versions ultérieures, vous pouvez n&#x27;autoriser que certaines photos. Nibras Shots ne fonctionne qu&#x27;avec les photos que vous autorisez, et vous pouvez aussi ajouter vous-même des images avec le sélecteur de photos ou de fichiers du système.</li>
+<li>Déverrouillage par empreinte et visage (USE_BIOMETRIC, et USE_FINGERPRINT sur les anciennes versions d&#x27;Android) : uniquement si vous activez le verrouillage de l&#x27;application, pour ouvrir Nibras Shots avec votre empreinte ou votre visage. La vérification biométrique est effectuée par Android ; Nibras Shots ne voit ni ne stocke jamais les données de votre empreinte ou de votre visage.</li>
+<li>Démarrage après redémarrage (RECEIVE_BOOT_COMPLETED) : pour relancer la vérification automatique en arrière-plan des nouvelles captures après le redémarrage du téléphone, uniquement si l&#x27;analyse automatique est activée et que vous avez accepté cette politique.</li>
+<li>Autorisations ajoutées par la bibliothèque de travail en arrière-plan d&#x27;Android (WAKE_LOCK, FOREGROUND_SERVICE, ACCESS_NETWORK_STATE) : utilisées par WorkManager d&#x27;Android pour planifier les analyses en arrière-plan. ACCESS_NETWORK_STATE permet seulement à cette bibliothèque de vérifier l&#x27;état du réseau pour la planification ; Nibras Shots lui-même n&#x27;a pas l&#x27;autorisation d&#x27;accès à Internet.</li>
+</ul>
+<p>Nibras Shots n&#x27;utilise ni l&#x27;appareil photo, ni le micro, ni la position, ni les contacts, ni le téléphone, ni les SMS.</p>
+<h3>4. Reconnaissance de texte sur l&#x27;appareil</h3>
+<p>Nibras Shots lit le texte des captures avec la bibliothèque de reconnaissance de texte Google ML Kit, intégrée à l&#x27;application. Le modèle est inclus dans l&#x27;application, rien n&#x27;est donc téléchargé. La reconnaissance s&#x27;exécute entièrement sur votre téléphone et ne nécessite pas les services Google Play. Elle lit actuellement le texte en alphabet latin (par exemple anglais, azéri, turc, espagnol et français) ; elle ne lit pas encore le texte arabe ou cyrillique dans les captures. ML Kit contient du code de télémétrie, mais il ne peut rien envoyer car Nibras Shots n&#x27;a pas l&#x27;autorisation d&#x27;accès à Internet.</p>
+<h3>5. Ce qui est stocké sur votre appareil</h3>
+<p>Toutes les données restent dans le stockage propre à Nibras Shots sur votre téléphone :</p>
+<ul>
+<li>un index de vos captures : nom de fichier, dossier, date, taille, empreintes d&#x27;image servant à trouver les doublons ;</li>
+<li>le texte reconnu dans chaque capture et les informations qui y sont trouvées, comme les dates, prix, numéros de téléphone, adresses e-mail, liens et références de réservation ;</li>
+<li>les catégories, vos corrections de catégories, les dossiers, les notes et les favoris ;</li>
+<li>votre historique de recherche et les suggestions ;</li>
+<li>vos réglages, dont la langue, le thème, les réglages de verrouillage et une forme protégée (hachée) de votre code PIN ;</li>
+<li>votre choix de consentement ;</li>
+<li>des copies des images que vous importez vous-même avec le sélecteur, et des fichiers de sauvegarde temporaires dans le cache de l&#x27;application.</li>
+</ul>
+<p>Les fichiers de captures eux-mêmes restent là où votre téléphone les a enregistrés, sauf les images importées avec le sélecteur, qui sont copiées dans l&#x27;application.</p>
+<h3>6. Sauvegardes</h3>
+<p>Vous pouvez exporter un fichier de sauvegarde et le restaurer plus tard. La sauvegarde est un fichier que vous enregistrez ou partagez vous-même ; Nibras Shots ne l&#x27;envoie nulle part. La sauvegarde n&#x27;est pas chiffrée et contient le texte reconnu ainsi que vos dossiers, notes et historique de recherche ; conservez-la donc en lieu sûr. La sauvegarde automatique dans le cloud d&#x27;Android et le transfert d&#x27;un appareil à l&#x27;autre sont désactivés pour Nibras Shots.</p>
+<h3>7. Pas d&#x27;Internet</h3>
+<p>Nibras Shots n&#x27;a pas l&#x27;autorisation d&#x27;accès à Internet. Ni l&#x27;application ni les bibliothèques qu&#x27;elle contient ne peuvent se connecter à Internet.</p>
+<h3>8. Aucun partage avec des tiers</h3>
+<p>Nibras Shots ne partage vos données ni avec le développeur ni avec aucun tiers. Les actions que vous lancez vous-même, comme partager une capture ou une sauvegarde, ouvrir un lien, appeler un numéro de téléphone ou ajouter une date à votre agenda, sont transmises à l&#x27;application que vous choisissez, et la politique de confidentialité de cette application s&#x27;applique.</p>
+<h3>9. Supprimer vos données</h3>
+<ul>
+<li>Supprimez une capture de l&#x27;index de Nibras Shots dans la visionneuse ; vous pouvez aussi choisir de supprimer le fichier de votre téléphone.</li>
+<li>Réglages &gt; Effacer l&#x27;index local supprime l&#x27;index, le texte reconnu, les dossiers, les notes, l&#x27;historique de recherche, les corrections de catégories, les copies importées et les fichiers de sauvegarde en cache.</li>
+<li>Désinstaller Nibras Shots, ou Paramètres Android &gt; Applications &gt; Nibras Shots &gt; Stockage &gt; Effacer les données, supprime toutes les données stockées par l&#x27;application.</li>
+<li>Les fichiers de sauvegarde que vous avez enregistrés ailleurs doivent être supprimés par vous.</li>
+</ul>
+<p>Comme le développeur ne détient aucune donnée, il n&#x27;y a rien à supprimer sur un serveur.</p>
+<h3>10. Enfants</h3>
+<p>Nibras Shots ne collecte d&#x27;informations personnelles auprès de personne, y compris les enfants, et ne s&#x27;adresse pas aux enfants de moins de 13 ans. Les parents ou tuteurs qui laissent un enfant utiliser le téléphone peuvent lire cette politique avant d&#x27;accepter.</p>
+<h3>11. Modifications de cette politique</h3>
+<p>Si cette politique change, la date d&#x27;entrée en vigueur et la version de la politique sont mises à jour, et Nibras Shots vous demande de la lire et de l&#x27;accepter à nouveau.</p>
+<h3>12. Vos droits en matière de confidentialité</h3>
+<p>Toutes les données conservées par Nibras Shots sont stockées uniquement sur votre appareil ; vous pouvez donc exercer ces droits vous-même dans l&#x27;application, sans rien demander à personne :</p>
+<ul>
+<li>Accès et copie : ouvrez une capture dans l&#x27;application pour voir ses détails et le texte reconnu, copiez ce texte ou exportez un fichier de sauvegarde (Réglages) contenant l&#x27;index, le texte reconnu, les dossiers, les notes et l&#x27;historique de recherche.</li>
+<li>Rectification : changez la catégorie d&#x27;une capture et modifiez les noms et les notes des dossiers dans l&#x27;application.</li>
+<li>Suppression : supprimez des captures de l&#x27;index ou de votre téléphone, effacez toutes les données indexées dans les Réglages ou désinstallez l&#x27;application (voir section 9).</li>
+<li>Retrait du consentement : Réglages &gt; Confidentialité (voir section 2).</li>
+</ul>
+<p>Le développeur ne détient aucune de vos données et ne peut pas les voir. Pour toute question ou réclamation relative à la confidentialité, écrivez à nibrascode@gmail.com. Vous recevrez une réponse dans un délai maximal de 15 jours ouvrables.</p>
+<h3>13. Contact</h3>
+<p>Développeur : Nibras Code</p>
+<p>E-mail : nibrascode@gmail.com</p>
+</section>
+</body>
+</html>
