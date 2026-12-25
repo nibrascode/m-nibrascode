@@ -65,7 +65,7 @@ NAMES = {
     "Ziruv": L(ru="Ziruv", fr="Ziruv", de="Ziruv", es="Ziruv", pt="Ziruv", id="Ziruv", ur="زیروف", fa="زیروف", hi="Ziruv", zh="Ziruv", ja="Ziruv", ko="Ziruv"),
     "Nibras Formulas & Calculator": L(ru="Nibras Формулы и Калькулятор", fr="Nibras Formules Calculatrice", de="Nibras Formeln & Rechner", es="Nibras Fórmulas y Calculadora", pt="Nibras Fórmulas e Calculadora", id="Nibras Rumus & Kalkulator", ur="Nibras فارمولے اور کیلکولیٹر", fa="Nibras فرمول‌ها و ماشین‌حساب", hi="Nibras Formulas & Calculator", zh="Nibras 公式与计算器", ja="Nibras 公式＆電卓", ko="Nibras 공식 & 계산기"),
     "WakeProof": L(ru="WakeProof", fr="WakeProof", de="WakeProof", es="WakeProof", pt="WakeProof", id="WakeProof", ur="WakeProof", fa="WakeProof", hi="WakeProof", zh="WakeProof", ja="WakeProof", ko="WakeProof"),
-    "MyCar Garage": L(ru="MyCar Garage", fr="MyCar Garage", de="MyCar Garage", es="MyCar Garage", pt="MyCar Garage", id="MyCar Garage", ur="MyCar Garage", fa="MyCar Garage", hi="MyCar Garage", zh="MyCar Garage", ja="MyCar Garage", ko="MyCar Garage"),
+    "Nibras Araba": L(ru="Nibras Araba", fr="Nibras Araba", de="Nibras Araba", es="Nibras Araba", pt="Nibras Araba", id="Nibras Araba", ur="Nibras Araba", fa="Nibras Araba", hi="Nibras Araba", zh="Nibras Araba", ja="Nibras Araba", ko="Nibras Araba"),
 }
 
 TAGLINES = {
